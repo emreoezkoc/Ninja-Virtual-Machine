@@ -1,0 +1,144 @@
+[2025-05-25 14:59:08.612029] Start of evaluation log for submission 'f3228810-75f7-40fe-9f13-420a8e5b6eb2'.
+[2025-05-25 14:59:08.612803] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-05-25 14:59:08.640418] Preparing the sandbox
+[2025-05-25 14:59:09.115843] Unpacking submission in sandbox
+[2025-05-25 14:59:09.449880] Building the test subject
+[2025-05-25 14:59:09.450257] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-05-25 14:59:09.831538] Build log:
+gcc -g -Wall -std=c99 -pedantic -o njvm src/njvm.c
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `add':
+/home/solution/njvm/src/njvm.c:188: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:189: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:190: undefined reference to `bigAdd'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:192: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:195: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:196: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:196: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:197: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o:/home/solution/njvm/src/njvm.c:202: more undefined references to `bip' follow
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `sub':
+/home/solution/njvm/src/njvm.c:205: undefined reference to `bigSub'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:207: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:210: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:211: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:211: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:214: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o:/home/solution/njvm/src/njvm.c:218: more undefined references to `bip' follow
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `mul':
+/home/solution/njvm/src/njvm.c:221: undefined reference to `bigMul'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:224: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:227: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:228: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:228: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:232: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o:/home/solution/njvm/src/njvm.c:236: more undefined references to `bip' follow
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `divi':
+/home/solution/njvm/src/njvm.c:239: undefined reference to `bigDiv'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:241: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:244: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:245: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:245: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:249: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o:/home/solution/njvm/src/njvm.c:253: more undefined references to `bip' follow
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `mod':
+/home/solution/njvm/src/njvm.c:256: undefined reference to `bigDiv'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:258: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:261: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:262: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:262: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:266: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o:/home/solution/njvm/src/njvm.c:340: more undefined references to `bip' follow
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `eq':
+/home/solution/njvm/src/njvm.c:351: undefined reference to `bigCmp'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:353: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:363: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:364: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:369: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:370: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `ne':
+/home/solution/njvm/src/njvm.c:379: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:380: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:390: undefined reference to `bigCmp'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:392: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:402: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:403: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:408: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:409: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `lt':
+/home/solution/njvm/src/njvm.c:414: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:415: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:425: undefined reference to `bigCmp'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:427: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:437: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:438: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:443: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:444: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `gt':
+/home/solution/njvm/src/njvm.c:451: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:452: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:462: undefined reference to `bigCmp'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:464: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:474: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:475: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:481: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:482: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `le':
+/home/solution/njvm/src/njvm.c:488: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:489: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:499: undefined reference to `bigCmp'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:501: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:511: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:512: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:517: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:518: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `ge':
+/home/solution/njvm/src/njvm.c:525: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:526: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:536: undefined reference to `bigCmp'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:538: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:548: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:549: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:554: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:555: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `newa':
+/home/solution/njvm/src/njvm.c:639: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:640: undefined reference to `bigToInt'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `getfa':
+/home/solution/njvm/src/njvm.c:664: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:670: undefined reference to `bigToInt'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `putfa':
+/home/solution/njvm/src/njvm.c:685: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:693: undefined reference to `bigToInt'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `getsz':
+/home/solution/njvm/src/njvm.c:709: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:710: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:713: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:714: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `refeq':
+/home/solution/njvm/src/njvm.c:729: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:730: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:732: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:733: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `refne':
+/home/solution/njvm/src/njvm.c:743: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:744: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:746: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:747: undefined reference to `bip'
+/usr/bin/ld: /tmp/ccs8rXZF.o: in function `Ausgabe':
+/home/solution/njvm/src/njvm.c:831: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:834: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:881: undefined reference to `bigRead'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:882: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:886: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:887: undefined reference to `bigPrint'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:896: undefined reference to `bigFromInt'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:897: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:903: undefined reference to `bip'
+/usr/bin/ld: /home/solution/njvm/src/njvm.c:911: undefined reference to `bigToInt'
+collect2: error: ld returned 1 exit status
+[2025-05-25 14:59:09.832447] Error: '/home/solution/njvm/mknjvm' failed (Exit code 1)!'
+[2025-05-25 14:59:09.832476] Error: Could not build the submitted solution.
+[2025-05-25 14:59:09.832513] Building the test subject failed.
+[2025-05-25 14:59:10.018296] You have NOT PASSED this assignment.
+[2025-05-25 14:59:10.018572] You can try again. Deadline: 14.07.2025 00:05
+

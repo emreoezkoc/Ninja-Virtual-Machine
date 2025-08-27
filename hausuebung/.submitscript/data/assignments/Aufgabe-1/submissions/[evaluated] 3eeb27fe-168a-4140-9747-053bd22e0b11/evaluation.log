@@ -1,0 +1,269 @@
+[2025-04-18 20:04:09.188277] Start of evaluation log for submission '3eeb27fe-168a-4140-9747-053bd22e0b11'.
+[2025-04-18 20:04:09.188932] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-04-18 20:04:09.202415] Preparing the sandbox
+[2025-04-18 20:04:09.776926] Unpacking submission in sandbox
+[2025-04-18 20:04:10.115952] Building the test subject
+[2025-04-18 20:04:10.116652] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-04-18 20:04:10.580407] Build log:
+gcc -g -Wall -std=c99 -pedantic -o njvm src/njvm.c
+[2025-04-18 20:04:10.685778] Beginning evaluation.
+[2025-04-18 20:04:10.685898] Evaluating test00 with the submitted solution.
+[2025-04-18 20:04:10.686804] Running '/home/solution/njvm/njvm /home/tests/test00/test00.bin'.
+[2025-04-18 20:04:10.809708] Outputs match.
+[2025-04-18 20:04:10.809744] Test passed.
+[2025-04-18 20:04:10.809760] Running Score: 1/1
+
+[2025-04-18 20:04:10.809779] Evaluating test01 with the submitted solution.
+[2025-04-18 20:04:10.810613] Running '/home/solution/njvm/njvm /home/tests/test01/test01.bin'.
+[2025-04-18 20:04:10.921531] Outputs match.
+[2025-04-18 20:04:10.921560] Test passed.
+[2025-04-18 20:04:10.921572] Running Score: 2/2
+
+[2025-04-18 20:04:10.921589] Evaluating test02 with the submitted solution.
+[2025-04-18 20:04:10.922463] Running '/home/solution/njvm/njvm /home/tests/test02/test02.bin'.
+[2025-04-18 20:04:11.036957] Outputs match.
+[2025-04-18 20:04:11.036993] Test passed.
+[2025-04-18 20:04:11.037011] Running Score: 3/3
+
+[2025-04-18 20:04:11.037035] Evaluating test03 with the submitted solution.
+[2025-04-18 20:04:11.037940] Running '/home/solution/njvm/njvm /home/tests/test03/test03.bin'.
+[2025-04-18 20:04:11.160441] Outputs match.
+[2025-04-18 20:04:11.160491] Test passed.
+[2025-04-18 20:04:11.160510] Running Score: 4/4
+
+[2025-04-18 20:04:11.160535] Evaluating test04 with the submitted solution.
+[2025-04-18 20:04:11.161403] Running '/home/solution/njvm/njvm /home/tests/test04/test04.bin'.
+[2025-04-18 20:04:11.269184] Outputs match.
+[2025-04-18 20:04:11.269368] Test passed.
+[2025-04-18 20:04:11.269390] Running Score: 5/5
+
+[2025-04-18 20:04:11.269408] Evaluating test05 with the submitted solution.
+[2025-04-18 20:04:11.270901] Running '/home/solution/njvm/njvm /home/tests/test05/test05.bin'.
+[2025-04-18 20:04:11.386579] Outputs match.
+[2025-04-18 20:04:11.386616] Test passed.
+[2025-04-18 20:04:11.386634] Running Score: 6/6
+
+[2025-04-18 20:04:11.386665] Evaluating test06 with the submitted solution.
+[2025-04-18 20:04:11.387650] Running '/home/solution/njvm/njvm /home/tests/test06/test06.bin'.
+[2025-04-18 20:04:11.503223] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,5
+< 2
+< -2
+< -2
+< 2
+---
+> 328
+> -328
+> -328
+> 328
+[2025-04-18 20:04:11.503261] Test not passed.
+[2025-04-18 20:04:11.503272] Running Score: 6/7
+
+[2025-04-18 20:04:11.503294] Evaluating test07 with the submitted solution.
+[2025-04-18 20:04:11.504267] Running '/home/solution/njvm/njvm /home/tests/test07/test07.bin'.
+[2025-04-18 20:04:11.628978] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,5
+< 32
+< 32
+< -32
+< -32
+---
+> 112
+> 112
+> -112
+> -112
+[2025-04-18 20:04:11.629014] Test not passed.
+[2025-04-18 20:04:11.629043] Running Score: 6/8
+
+[2025-04-18 20:04:11.629062] Evaluating test08 with the submitted solution.
+[2025-04-18 20:04:11.630031] Running '/home/solution/njvm/njvm /home/tests/test08/test08.bin'.
+[2025-04-18 20:04:11.752103] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2
+< 8421000
+---
+> 8290440
+[2025-04-18 20:04:11.752141] Test not passed.
+[2025-04-18 20:04:11.752158] Running Score: 6/9
+
+[2025-04-18 20:04:11.752181] Evaluating test09 with the submitted solution.
+[2025-04-18 20:04:11.753090] Running '/home/solution/njvm/njvm /home/tests/test09/test09.bin'.
+[2025-04-18 20:04:11.878106] Outputs match.
+[2025-04-18 20:04:11.878141] Test passed.
+[2025-04-18 20:04:11.878156] Running Score: 7/10
+
+[2025-04-18 20:04:11.878181] Evaluating test10 with the submitted solution.
+[2025-04-18 20:04:11.879509] Running '/home/solution/njvm/njvm /home/tests/test10/test10.bin'.
+[2025-04-18 20:04:11.997913] Outputs match.
+[2025-04-18 20:04:11.997938] Test passed.
+[2025-04-18 20:04:11.997949] Running Score: 8/11
+
+[2025-04-18 20:04:11.997967] Evaluating test11 with the submitted solution.
+[2025-04-18 20:04:11.998776] Running '/home/solution/njvm/njvm /home/tests/test11/test11.bin'.
+[2025-04-18 20:04:12.120249] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-18 20:04:12.120299] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test11/test11.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+1
+0
+1
+0
+[2025-04-18 20:04:12.120322] Test not passed.
+[2025-04-18 20:04:12.120333] Running Score: 8/12
+
+[2025-04-18 20:04:12.120351] Evaluating test12 with the submitted solution.
+[2025-04-18 20:04:12.121300] Running '/home/solution/njvm/njvm /home/tests/test12/test12.bin'.
+[2025-04-18 20:04:17.132022] Failed test due to timeout.
+[2025-04-18 20:04:17.132071] Test not passed.
+[2025-04-18 20:04:17.132091] Running Score: 8/13
+
+[2025-04-18 20:04:17.132119] Evaluating test13 with the submitted solution.
+[2025-04-18 20:04:17.133032] Running '/home/solution/njvm/njvm /home/tests/test13/test13.bin'.
+[2025-04-18 20:04:22.140609] Failed test due to timeout.
+[2025-04-18 20:04:22.140644] Test not passed.
+[2025-04-18 20:04:22.140656] Running Score: 8/14
+
+[2025-04-18 20:04:22.140702] Evaluating test14 with the submitted solution.
+[2025-04-18 20:04:22.141516] Running '/home/solution/njvm/njvm /home/tests/test14/test14.bin'.
+[2025-04-18 20:04:22.278984] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-18 20:04:22.279356] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test14/test14.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+[2025-04-18 20:04:22.279672] Test not passed.
+[2025-04-18 20:04:22.279691] Running Score: 8/15
+
+[2025-04-18 20:04:22.279719] Evaluating test15 with the submitted solution.
+[2025-04-18 20:04:22.280645] Running '/home/solution/njvm/njvm /home/tests/test15/test15.bin'.
+[2025-04-18 20:04:27.288280] Failed test due to timeout.
+[2025-04-18 20:04:27.288314] Test not passed.
+[2025-04-18 20:04:27.288326] Running Score: 8/16
+
+[2025-04-18 20:04:27.288364] Evaluating test16 with the submitted solution.
+[2025-04-18 20:04:27.289595] Running '/home/solution/njvm/njvm /home/tests/test16/test16.bin'.
+[2025-04-18 20:04:32.296663] Failed test due to timeout.
+[2025-04-18 20:04:32.296722] Test not passed.
+[2025-04-18 20:04:32.296745] Running Score: 8/17
+
+[2025-04-18 20:04:32.296779] Evaluating test17 with the submitted solution.
+[2025-04-18 20:04:32.297748] Running '/home/solution/njvm/njvm /home/tests/test17/test17.bin'.
+[2025-04-18 20:04:37.589338] Failed test due to timeout.
+[2025-04-18 20:04:38.521754] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test17/test17.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n(1) = pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+pushg sda [0]= 99999
+popg Fehler
+popg global pointer 100000
+pushg Fehler
+[2025-04-18 20:04:38.533572] Test not passed.
+[2025-04-18 20:04:38.533644] Running Score: 8/18
+
+[2025-04-18 20:04:38.533674] Evaluating test18 with the submitted solution.
+[2025-04-18 20:04:38.534741] Running '/home/solution/njvm/njvm /home/tests/test18/test18.bin'.
+[2025-04-18 20:04:38.739502] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-18 20:04:38.739557] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test18/test18.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+drop Fehler 2
+[2025-04-18 20:04:38.739597] Test not passed.
+[2025-04-18 20:04:38.739618] Running Score: 8/19
+
+[2025-04-18 20:04:38.739651] Evaluating test19 with the submitted solution.
+[2025-04-18 20:04:38.740485] Running '/home/solution/njvm/njvm /home/tests/test19/test19.bin'.
+[2025-04-18 20:04:43.748419] Failed test due to timeout.
+[2025-04-18 20:04:43.748457] Test not passed.
+[2025-04-18 20:04:43.748469] Running Score: 8/20
+
+[2025-04-18 20:04:43.748505] Final score: 8/20 (40%). 
+[2025-04-18 20:04:43.748631] 50% are needed to pass.
+[2025-04-18 20:04:43.964107] You have NOT PASSED this assignment.
+[2025-04-18 20:04:43.964395] You can try again. Deadline: 01.06.2025 00:05
+

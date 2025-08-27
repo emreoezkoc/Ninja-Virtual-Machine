@@ -1,0 +1,493 @@
+[2025-06-11 17:21:49.309331] Start of evaluation log for submission 'a856994a-be54-4696-a09a-7fa2327a2260'.
+[2025-06-11 17:21:49.309855] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-06-11 17:21:49.325596] Preparing the sandbox
+[2025-06-11 17:21:49.836640] Unpacking submission in sandbox
+[2025-06-11 17:21:50.162120] Building the test subject
+[2025-06-11 17:21:50.162606] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-06-11 17:21:50.543919] Build log:
+gcc -L src/bigint/bigint/build/lib -I src/bigint/bigint/build/include -g -Wall -std=c99 -pedantic -o njvm src/njvm.c -lbigint
+[2025-06-11 17:21:50.650501] Beginning evaluation.
+[2025-06-11 17:21:50.650661] Evaluating test00 with the submitted solution.
+[2025-06-11 17:21:50.651633] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test00/coll1.bin'.
+[2025-06-11 17:21:50.750527] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,34d0
+< Ninja Virtual Machine started
+< n(1) = 0
+< n(2) = 1
+< n(3) = 7
+< n(4) = 2
+< n(5) = 5
+< n(6) = 8
+< n(7) = 16
+< n(8) = 3
+< n(9) = 19
+< n(10) = 6
+< n(11) = 14
+< n(12) = 9
+< n(13) = 9
+< n(14) = 17
+< n(15) = 17
+< n(16) = 4
+< n(17) = 12
+< n(18) = 20
+< n(19) = 20
+< n(20) = 7
+< n(21) = 7
+< n(22) = 15
+< n(23) = 15
+< n(24) = 10
+< n(25) = 23
+< n(26) = 10
+< n(27) = 111
+< n(28) = 18
+< n(29) = 18
+< n(30) = 18
+< n(31) = 106
+< n(32) = 5
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:50.750747] Test not passed.
+[2025-06-11 17:21:50.750764] Running Score: 0/1
+
+[2025-06-11 17:21:50.750793] Evaluating test01 with the submitted solution.
+[2025-06-11 17:21:50.752107] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test01/coll2.bin'.
+[2025-06-11 17:21:50.872200] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,34d0
+< Ninja Virtual Machine started
+< n(1) = 0
+< n(2) = 1
+< n(3) = 7
+< n(4) = 2
+< n(5) = 5
+< n(6) = 8
+< n(7) = 16
+< n(8) = 3
+< n(9) = 19
+< n(10) = 6
+< n(11) = 14
+< n(12) = 9
+< n(13) = 9
+< n(14) = 17
+< n(15) = 17
+< n(16) = 4
+< n(17) = 12
+< n(18) = 20
+< n(19) = 20
+< n(20) = 7
+< n(21) = 7
+< n(22) = 15
+< n(23) = 15
+< n(24) = 10
+< n(25) = 23
+< n(26) = 10
+< n(27) = 111
+< n(28) = 18
+< n(29) = 18
+< n(30) = 18
+< n(31) = 106
+< n(32) = 5
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:50.872425] Test not passed.
+[2025-06-11 17:21:50.872441] Running Score: 0/2
+
+[2025-06-11 17:21:50.872464] Evaluating test02 with the submitted solution.
+[2025-06-11 17:21:50.873266] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test02/fact1.bin'.
+[2025-06-11 17:21:50.981805] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,3d0
+< Ninja Virtual Machine started
+< 100! = 93326215443944152681699238856266700490715968264381621468592963895217599993229915608941463976156518286253697920827223758251185210916864000000000000000000000000
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:50.981875] Test not passed.
+[2025-06-11 17:21:50.981894] Running Score: 0/3
+
+[2025-06-11 17:21:50.981917] Evaluating test03 with the submitted solution.
+[2025-06-11 17:21:50.982715] Running '/home/solution/njvm/njvm --stack 64 --heap 256 --gcpurge /home/tests/test03/fact2.bin'.
+[2025-06-11 17:21:51.085569] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,3d0
+< Ninja Virtual Machine started
+< 200! = 788657867364790503552363213932185062295135977687173263294742533244359449963403342920304284011984623904177212138919638830257642790242637105061926624952829931113462857270763317237396988943922445621451664240254033291864131227428294853277524242407573903240321257405579568660226031904170324062351700858796178922222789623703897374720000000000000000000000000000000000000000000000000
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:51.085649] Test not passed.
+[2025-06-11 17:21:51.085682] Running Score: 0/4
+
+[2025-06-11 17:21:51.085708] Evaluating test04 with the submitted solution.
+[2025-06-11 17:21:51.086646] Running '/home/solution/njvm/njvm --stack 64 --heap 256 --gcpurge /home/tests/test04/factor.bin'.
+[2025-06-11 17:21:51.196465] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,404d0
+< Ninja Virtual Machine started
+< ----------------------------------------------------------------
+< 10^1+1 = 11 = 
+< factorize(11)
+< detected small prime factor 11
+< the number has been completely factorized
+< 11
+< check: product = 11
+< ----------------------------------------------------------------
+< 10^2+1 = 101 = 
+< factorize(101)
+< detected small prime factor 101
+< the number has been completely factorized
+< 101
+< check: product = 101
+< ----------------------------------------------------------------
+< 10^3+1 = 1001 = 
+< factorize(1001)
+< detected small prime factor 7
+< detected small prime factor 11
+< detected small prime factor 13
+< the number has been completely factorized
+< 7 * 11 * 13
+< check: product = 1001
+< ----------------------------------------------------------------
+< 10^4+1 = 10001 = 
+< factorize(10001)
+< detected small prime factor 73
+< detected small prime factor 137
+< the number has been completely factorized
+< 73 * 137
+< check: product = 10001
+< ----------------------------------------------------------------
+< 10^5+1 = 100001 = 
+< factorize(100001)
+< detected small prime factor 11
+< detected small prime factor 9091
+< the number has been completely factorized
+< 11 * 9091
+< check: product = 100001
+< ----------------------------------------------------------------
+< 10^6+1 = 1000001 = 
+< factorize(1000001)
+< detected small prime factor 101
+< detected small prime factor 9901
+< the number has been completely factorized
+< 101 * 9901
+< check: product = 1000001
+< ----------------------------------------------------------------
+[2025-06-11 17:21:51.196773] Test not passed.
+[2025-06-11 17:21:51.196791] Running Score: 0/5
+
+[2025-06-11 17:21:51.196813] Evaluating test05 with the submitted solution.
+[2025-06-11 17:21:51.197728] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test05/factor2.bin'.
+[2025-06-11 17:21:51.197763] Heaplimit (with ulimit -SHd) is 10000.
+[2025-06-11 17:21:51.304673] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,607d0
+< Ninja Virtual Machine started
+< ----------------------------------------------------------------
+< 42^1+1 = 43 = 
+< factorize(43)
+< detected small prime factor 43
+< the number has been completely factorized
+< 43
+< check: product = 43
+< ----------------------------------------------------------------
+< 42^2+1 = 1765 = 
+< factorize(1765)
+< detected small prime factor 5
+< detected small prime factor 353
+< the number has been completely factorized
+< 5 * 353
+< check: product = 1765
+< ----------------------------------------------------------------
+< 42^3+1 = 74089 = 
+< factorize(74089)
+< detected small prime factor 43
+< detected small prime factor 1723
+< the number has been completely factorized
+< 43 * 1723
+< check: product = 74089
+< ----------------------------------------------------------------
+< 42^4+1 = 3111697 = 
+< factorize(3111697)
+< detected small prime factor 17
+< detected small prime factor 183041
+< the number has been completely factorized
+< 17 * 183041
+< check: product = 3111697
+< ----------------------------------------------------------------
+< 42^5+1 = 130691233 = 
+< factorize(130691233)
+< detected small prime factor 43
+< detected small prime factor 131
+< detected small prime factor 23201
+< the number has been completely factorized
+< 43 * 131 * 23201
+< check: product = 130691233
+< ----------------------------------------------------------------
+< 42^6+1 = 5489031745 = 
+< factorize(5489031745)
+< detected small prime factor 5
+< detected small prime factor 353
+< detected small prime factor 673
+< detected small prime factor 4621
+< the number has been completely factorized
+[2025-06-11 17:21:51.305214] Test not passed.
+[2025-06-11 17:21:51.305236] Running Score: 0/6
+
+[2025-06-11 17:21:51.305356] Evaluating test06 with the submitted solution.
+[2025-06-11 17:21:51.307450] Running '/home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test06/fib1.bin'.
+[2025-06-11 17:21:51.307486] Heaplimit (with ulimit -SHd) is 900.
+[2025-06-11 17:21:51.423760] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 17:21:51.423821] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test06/fib1.bin' (Limited to 50 lines/10000 characters):
+bash: line 2:    99 Segmentation fault      /home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test06/fib1.bin
+[2025-06-11 17:21:51.423856] Test not passed.
+[2025-06-11 17:21:51.423871] Running Score: 0/7
+
+[2025-06-11 17:21:51.423894] Evaluating test07 with the submitted solution.
+[2025-06-11 17:21:51.424974] Running '/home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test07/fib2.bin'.
+[2025-06-11 17:21:51.425012] Heaplimit (with ulimit -SHd) is 900.
+[2025-06-11 17:21:51.539229] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 17:21:51.539285] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test07/fib2.bin' (Limited to 50 lines/10000 characters):
+bash: line 2:   106 Segmentation fault      /home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test07/fib2.bin
+[2025-06-11 17:21:51.539320] Test not passed.
+[2025-06-11 17:21:51.539335] Running Score: 0/8
+
+[2025-06-11 17:21:51.539358] Evaluating test08 with the submitted solution.
+[2025-06-11 17:21:51.540388] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test08/gcd.bin'.
+[2025-06-11 17:21:51.644441] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,3d0
+< Ninja Virtual Machine started
+< 86020
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:51.644609] Test not passed.
+[2025-06-11 17:21:51.644699] Running Score: 0/9
+
+[2025-06-11 17:21:51.644733] Evaluating test09 with the submitted solution.
+[2025-06-11 17:21:51.645667] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test09/harm.bin'.
+[2025-06-11 17:21:51.760527] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,3d0
+< Ninja Virtual Machine started
+< H(100) = 14466636279520351160221518043104131447711 / 2788815009188499086581352357412492142272 = 5.1873775176...
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:51.760587] Test not passed.
+[2025-06-11 17:21:51.760602] Running Score: 0/10
+
+[2025-06-11 17:21:51.760627] Evaluating test10 with the submitted solution.
+[2025-06-11 17:21:51.761411] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test10/lcon.bin'.
+[2025-06-11 17:21:51.880562] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,29d0
+< Ninja Virtual Machine started
+< 0
+< 1
+< 9
+< 10
+< 99
+< 100
+< 999
+< 1000
+< 9999
+< 10000
+< 99999
+< 100000
+< 999999
+< 1000000
+< 9999999
+< 10000000
+< 99999999
+< 100000000
+< 999999999
+< 1000000000
+< 9999999999
+< 12345678901234567890
+< 85968058271978839505040
+< 123456789012345678901234567890
+< 94522879687365475552814062743484560
+< 1234567890123456789012345678901234567890
+< 103929005307130220006098923584552504982110632080
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:51.880752] Test not passed.
+[2025-06-11 17:21:51.880769] Running Score: 0/11
+
+[2025-06-11 17:21:51.880792] Evaluating test11 with the submitted solution.
+[2025-06-11 17:21:51.881721] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test11/listrev.bin'.
+[2025-06-11 17:21:51.992665] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,4d0
+< Ninja Virtual Machine started
+< 0 1 2 3 4 5 6 7 8 9 
+< 9 8 7 6 5 4 3 2 1 0 
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:51.992734] Test not passed.
+[2025-06-11 17:21:51.992752] Running Score: 0/12
+
+[2025-06-11 17:21:51.992775] Evaluating test12 with the submitted solution.
+[2025-06-11 17:21:51.993630] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test12/matinv.bin'.
+[2025-06-11 17:21:52.089735] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,12d0
+< Ninja Virtual Machine started
+< 
+< 7/1  4/1  
+< 6/1  5/1  
+< 
+< 5/11  -4/11  
+< -6/11  7/11  
+< 
+< 7/1  4/1  
+< 6/1  5/1  
+< 
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:52.089847] Test not passed.
+[2025-06-11 17:21:52.089863] Running Score: 0/13
+
+[2025-06-11 17:21:52.089886] Evaluating test13 with the submitted solution.
+[2025-06-11 17:21:52.090671] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test13/tree.bin'.
+[2025-06-11 17:21:52.199922] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,15d0
+< Ninja Virtual Machine started
+< newInnerNode(
+<   '-',
+<   newLeafNode(5),
+<   newInnerNode(
+<     '*',
+<     newInnerNode(
+<       '+',
+<       newLeafNode(1),
+<       newLeafNode(3)),
+<     newInnerNode(
+<       '-',
+<       newLeafNode(4),
+<       newLeafNode(7))))
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:52.200052] Test not passed.
+[2025-06-11 17:21:52.200068] Running Score: 0/14
+
+[2025-06-11 17:21:52.200092] Evaluating test14 with the submitted solution.
+[2025-06-11 17:21:52.200922] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test14/tree2.bin'.
+[2025-06-11 17:21:52.345699] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,3d0
+< Ninja Virtual Machine started
+< result = 17
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:52.345757] Test not passed.
+[2025-06-11 17:21:52.345776] Running Score: 0/15
+
+[2025-06-11 17:21:52.345802] Evaluating test15 with the submitted solution.
+[2025-06-11 17:21:52.346602] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test15/tree3.bin'.
+[2025-06-11 17:21:52.447641] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,13d0
+< Ninja Virtual Machine started
+< 	pushc	5
+< 	pushc	1
+< 	pushc	3
+< 	add
+< 	pushc	4
+< 	pushc	7
+< 	sub
+< 	mul
+< 	sub
+< 	wrint
+< 	halt
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:52.447834] Test not passed.
+[2025-06-11 17:21:52.447851] Running Score: 0/16
+
+[2025-06-11 17:21:52.447876] Evaluating test16 with the submitted solution.
+[2025-06-11 17:21:52.448727] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test16/twodim.bin'.
+[2025-06-11 17:21:52.550170] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,5d0
+< Ninja Virtual Machine started
+< 11 12 13 14 
+< 21 22 23 24 
+< 31 32 33 34 
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:52.550242] Test not passed.
+[2025-06-11 17:21:52.550264] Running Score: 0/17
+
+[2025-06-11 17:21:52.550300] Evaluating test17 with the submitted solution.
+[2025-06-11 17:21:52.551109] Running '/home/solution/njvm/njvm /home/tests/test17/heap_test1.bin'.
+[2025-06-11 17:21:52.551149] Heaplimit (with ulimit -SHd) is 9000.
+[2025-06-11 17:21:52.662498] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-06-11 17:21:52.662586] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test17/heap_test1.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+[2025-06-11 17:21:52.662630] Output (stderr) of '/home/solution/njvm/njvm /home/tests/test17/heap_test1.bin' (Limited to 50 lines/10000 characters):
+malloc fehlgeschlagen
+[2025-06-11 17:21:52.662683] Test not passed.
+[2025-06-11 17:21:52.662705] Running Score: 0/18
+
+[2025-06-11 17:21:52.662734] Evaluating test18 with the submitted solution.
+[2025-06-11 17:21:52.663600] Running '/home/solution/njvm/njvm --stack 64 --heap 1800 /home/tests/test18/heap_test2.bin'.
+[2025-06-11 17:21:52.663641] Heaplimit (with ulimit -SHd) is 2000.
+[2025-06-11 17:21:52.763998] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 17:21:52.764050] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 1800 /home/tests/test18/heap_test2.bin' (Limited to 50 lines/10000 characters):
+bash: line 2:   176 Segmentation fault      /home/solution/njvm/njvm --stack 64 --heap 1800 /home/tests/test18/heap_test2.bin
+[2025-06-11 17:21:52.764091] Test not passed.
+[2025-06-11 17:21:52.764108] Running Score: 0/19
+
+[2025-06-11 17:21:52.764136] Evaluating test19 with the submitted solution.
+[2025-06-11 17:21:52.765013] Running '/home/solution/njvm/njvm --stack 64 --heap 32768 /home/tests/test19/heap_test3.bin'.
+[2025-06-11 17:21:52.765055] Heaplimit (with ulimit -SHd) is 34000.
+[2025-06-11 17:21:52.882593] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,3d0
+< Ninja Virtual Machine started
+< success!
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:52.882652] Test not passed.
+[2025-06-11 17:21:52.882667] Running Score: 0/20
+
+[2025-06-11 17:21:52.882693] Evaluating test20 with the submitted solution.
+[2025-06-11 17:21:52.883503] Running '/home/solution/njvm/njvm --gcpurge /home/tests/test20/heap_test1.bin'.
+[2025-06-11 17:21:52.883545] Heaplimit (with ulimit -SHd) is 9000.
+[2025-06-11 17:21:53.004206] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,3c1
+< Ninja Virtual Machine started
+< success!
+< Ninja Virtual Machine stopped
+---
+> unknown command line argument '--gcpurge' ,try './njvm --help'
+[2025-06-11 17:21:53.004288] Test not passed.
+[2025-06-11 17:21:53.004304] Running Score: 0/21
+
+[2025-06-11 17:21:53.004333] Evaluating test21 with the submitted solution.
+[2025-06-11 17:21:53.005225] Running '/home/solution/njvm/njvm --stack 64 --gcpurge --heap 2000 /home/tests/test21/heap_test2.bin'.
+[2025-06-11 17:21:53.005268] Heaplimit (with ulimit -SHd) is 2200.
+[2025-06-11 17:21:53.107592] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 17:21:53.107641] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --gcpurge --heap 2000 /home/tests/test21/heap_test2.bin' (Limited to 50 lines/10000 characters):
+bash: line 2:   197 Segmentation fault      /home/solution/njvm/njvm --stack 64 --gcpurge --heap 2000 /home/tests/test21/heap_test2.bin
+[2025-06-11 17:21:53.107666] Test not passed.
+[2025-06-11 17:21:53.107680] Running Score: 0/22
+
+[2025-06-11 17:21:53.107703] Evaluating test22 with the submitted solution.
+[2025-06-11 17:21:53.108490] Running '/home/solution/njvm/njvm --stack 64 --heap 32768 --gcpurge /home/tests/test22/heap_test3.bin'.
+[2025-06-11 17:21:53.108559] Heaplimit (with ulimit -SHd) is 34000.
+[2025-06-11 17:21:53.213209] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1,3d0
+< Ninja Virtual Machine started
+< success!
+< Ninja Virtual Machine stopped
+[2025-06-11 17:21:53.213300] Test not passed.
+[2025-06-11 17:21:53.213324] Running Score: 0/23
+
+[2025-06-11 17:21:53.213357] Evaluating test23 with the submitted solution.
+[2025-06-11 17:21:53.214372] Running '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test23/factor2.bin'.
+[2025-06-11 17:21:53.318572] Results do not match. Expected a failure with exit code != 0, but submission succeeded with exit code '0'.
+[2025-06-11 17:21:53.318622] No output (stdout) for '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test23/factor2.bin' available.
+[2025-06-11 17:21:53.318646] No output (stderr) for '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test23/factor2.bin' available.
+[2025-06-11 17:21:53.318674] Test not passed.
+[2025-06-11 17:21:53.318691] Running Score: 0/24
+
+[2025-06-11 17:21:53.318718] Evaluating test24 with the submitted solution.
+[2025-06-11 17:21:53.319457] Running '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test24/heap_test1.bin'.
+[2025-06-11 17:21:53.444965] Results do not match. Expected a failure with exit code != 0, but submission succeeded with exit code '0'.
+[2025-06-11 17:21:53.445011] No output (stdout) for '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test24/heap_test1.bin' available.
+[2025-06-11 17:21:53.445030] No output (stderr) for '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test24/heap_test1.bin' available.
+[2025-06-11 17:21:53.445055] Test not passed.
+[2025-06-11 17:21:53.445076] Running Score: 0/25
+
+[2025-06-11 17:21:53.445104] Evaluating test25 with the submitted solution.
+[2025-06-11 17:21:53.445835] Running '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test25/heap_test2.bin'.
+[2025-06-11 17:21:53.541777] Results do not match. Expected a failure with exit code != 0, but submission succeeded with exit code '0'.
+[2025-06-11 17:21:53.541824] No output (stdout) for '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test25/heap_test2.bin' available.
+[2025-06-11 17:21:53.541844] No output (stderr) for '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test25/heap_test2.bin' available.
+[2025-06-11 17:21:53.541866] Test not passed.
+[2025-06-11 17:21:53.541883] Running Score: 0/26
+
+[2025-06-11 17:21:53.541912] Evaluating test26 with the submitted solution.
+[2025-06-11 17:21:53.542649] Running '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test26/heap_test3.bin'.
+[2025-06-11 17:21:53.653620] Results do not match. Expected a failure with exit code != 0, but submission succeeded with exit code '0'.
+[2025-06-11 17:21:53.653661] No output (stdout) for '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test26/heap_test3.bin' available.
+[2025-06-11 17:21:53.653678] No output (stderr) for '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test26/heap_test3.bin' available.
+[2025-06-11 17:21:53.653700] Test not passed.
+[2025-06-11 17:21:53.653716] Running Score: 0/27
+
+[2025-06-11 17:21:53.653751] Final score: 0/27 (0%). 
+[2025-06-11 17:21:53.653854] 62% are needed to pass.
+[2025-06-11 17:21:53.842883] You have NOT PASSED this assignment.
+[2025-06-11 17:21:53.843177] You can try again. Deadline: 14.07.2025 00:05
+

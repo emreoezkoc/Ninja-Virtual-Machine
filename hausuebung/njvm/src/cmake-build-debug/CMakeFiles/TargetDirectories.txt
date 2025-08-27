@@ -1,0 +1,3 @@
+/home/chizzilig/KSP_public/hausuebung/njvm/src/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/home/chizzilig/KSP_public/hausuebung/njvm/src/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/chizzilig/KSP_public/hausuebung/njvm/src/cmake-build-debug/CMakeFiles/njvm.dir

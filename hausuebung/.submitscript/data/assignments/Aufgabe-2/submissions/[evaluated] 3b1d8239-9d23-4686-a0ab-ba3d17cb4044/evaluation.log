@@ -1,0 +1,16 @@
+[2025-06-11 15:55:17.005082] Start of evaluation log for submission '3b1d8239-9d23-4686-a0ab-ba3d17cb4044'.
+[2025-06-11 15:55:17.005417] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-06-11 15:55:17.020896] Preparing the sandbox
+[2025-06-11 15:55:17.555119] Unpacking submission in sandbox
+[2025-06-11 15:55:17.864620] Building the test subject
+[2025-06-11 15:55:17.864930] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-06-11 15:55:18.312520] Build log:
+gcc -L bigint/bigint/build/lib -I bigint/bigint/build/include -g -Wall -std=c99 -pedantic -o njvm src/njvm.c -lbigint
+/usr/bin/ld: cannot find -lbigint
+collect2: error: ld returned 1 exit status
+[2025-06-11 15:55:18.312549] Error: '/home/solution/njvm/mknjvm' failed (Exit code 1)!'
+[2025-06-11 15:55:18.312561] Error: Could not build the submitted solution.
+[2025-06-11 15:55:18.312588] Building the test subject failed.
+[2025-06-11 15:55:18.485089] You have NOT PASSED this assignment.
+[2025-06-11 15:55:18.485302] You can try again. Deadline: 14.07.2025 00:05
+

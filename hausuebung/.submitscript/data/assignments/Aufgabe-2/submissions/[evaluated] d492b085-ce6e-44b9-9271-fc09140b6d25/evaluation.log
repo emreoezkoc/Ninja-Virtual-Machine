@@ -1,0 +1,289 @@
+[2025-06-11 18:26:08.078750] Start of evaluation log for submission 'd492b085-ce6e-44b9-9271-fc09140b6d25'.
+[2025-06-11 18:26:08.079507] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-06-11 18:26:08.093947] Preparing the sandbox
+[2025-06-11 18:26:08.620731] Unpacking submission in sandbox
+[2025-06-11 18:26:08.946679] Building the test subject
+[2025-06-11 18:26:08.947024] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-06-11 18:26:09.347878] Build log:
+gcc -L src/bigint/bigint/build/lib -I src/bigint/bigint/build/include -g -Wall -std=c99 -pedantic -o njvm src/njvm.c -lbigint
+[2025-06-11 18:26:09.448183] Beginning evaluation.
+[2025-06-11 18:26:09.448312] Evaluating test00 with the submitted solution.
+[2025-06-11 18:26:09.449198] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test00/coll1.bin'.
+[2025-06-11 18:26:09.554049] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:09.554080] Test not passed.
+[2025-06-11 18:26:09.554092] Running Score: 0/1
+
+[2025-06-11 18:26:09.554109] Evaluating test01 with the submitted solution.
+[2025-06-11 18:26:09.554933] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test01/coll2.bin'.
+[2025-06-11 18:26:09.674237] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:09.674266] Test not passed.
+[2025-06-11 18:26:09.674278] Running Score: 0/2
+
+[2025-06-11 18:26:09.674302] Evaluating test02 with the submitted solution.
+[2025-06-11 18:26:09.675093] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test02/fact1.bin'.
+[2025-06-11 18:26:09.775944] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:09.775996] Test not passed.
+[2025-06-11 18:26:09.776012] Running Score: 0/3
+
+[2025-06-11 18:26:09.776036] Evaluating test03 with the submitted solution.
+[2025-06-11 18:26:09.776820] Running '/home/solution/njvm/njvm --stack 64 --heap 256 --gcpurge /home/tests/test03/fact2.bin'.
+[2025-06-11 18:26:09.893381] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:09.893413] Test not passed.
+[2025-06-11 18:26:09.893424] Running Score: 0/4
+
+[2025-06-11 18:26:09.893441] Evaluating test04 with the submitted solution.
+[2025-06-11 18:26:09.894386] Running '/home/solution/njvm/njvm --stack 64 --heap 256 --gcpurge /home/tests/test04/factor.bin'.
+[2025-06-11 18:26:10.143922] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 18:26:10.144000] Output (stdout) of '/home/solution/njvm/njvm --stack 64 --heap 256 --gcpurge /home/tests/test04/factor.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+Keine Dateiendung gefunden.
+----------------------------------------------------------------
+10^1+1 = 11 = 
+factorize(11)
+detected small prime factor 11
+the number has been completely factorized
+11
+check: product = 11
+----------------------------------------------------------------
+10^2+1 = 101 = 
+factorize(101)
+detected small prime factor 101
+the number has been completely factorized
+101
+check: product = 101
+----------------------------------------------------------------
+10^3+1 = 1001 = 
+factorize(1001)
+detected small prime factor 7
+detected small prime factor 11
+detected small prime factor 13
+the number has been completely factorized
+7 * 11 * 13
+check: product = 1001
+----------------------------------------------------------------
+10^4+1 = 10001 = 
+factorize(10001)
+detected small prime factor 73
+detected small prime factor 137
+the number has been completely factorized
+73 * 137
+check: product = 10001
+----------------------------------------------------------------
+10^5+1 = 100001 = 
+factorize(100001)
+detected small prime factor 11
+detected small prime factor 9091
+the number has been completely factorized
+11 * 9091
+check: product = 100001
+----------------------------------------------------------------
+10^6+1 = 1000001 = 
+factorize(1000001)
+detected small prime factor 101
+detected small prime factor 9901
+the number has been completely factorized
+101 * 9901
+check: product = 1000001
+----------------------------------------------------------------
+[2025-06-11 18:26:10.144062] Test not passed.
+[2025-06-11 18:26:10.144073] Running Score: 0/5
+
+[2025-06-11 18:26:10.144091] Evaluating test05 with the submitted solution.
+[2025-06-11 18:26:10.145002] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test05/factor2.bin'.
+[2025-06-11 18:26:10.145029] Heaplimit (with ulimit -SHd) is 10000.
+[2025-06-11 18:26:10.243230] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-06-11 18:26:10.243277] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test05/factor2.bin' (Limited to 50 lines/10000 characters):
+malloc fehlgeschlagen
+[2025-06-11 18:26:10.243307] Test not passed.
+[2025-06-11 18:26:10.243324] Running Score: 0/6
+
+[2025-06-11 18:26:10.243345] Evaluating test06 with the submitted solution.
+[2025-06-11 18:26:10.244143] Running '/home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test06/fib1.bin'.
+[2025-06-11 18:26:10.244171] Heaplimit (with ulimit -SHd) is 900.
+[2025-06-11 18:26:10.341888] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 18:26:10.341926] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test06/fib1.bin' (Limited to 50 lines/10000 characters):
+bash: line 2:   101 Segmentation fault      /home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test06/fib1.bin
+[2025-06-11 18:26:10.341948] Test not passed.
+[2025-06-11 18:26:10.341959] Running Score: 0/7
+
+[2025-06-11 18:26:10.341977] Evaluating test07 with the submitted solution.
+[2025-06-11 18:26:10.342761] Running '/home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test07/fib2.bin'.
+[2025-06-11 18:26:10.342789] Heaplimit (with ulimit -SHd) is 900.
+[2025-06-11 18:26:10.444103] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 18:26:10.444143] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test07/fib2.bin' (Limited to 50 lines/10000 characters):
+bash: line 2:   108 Segmentation fault      /home/solution/njvm/njvm --stack 64 --heap 256 /home/tests/test07/fib2.bin
+[2025-06-11 18:26:10.444165] Test not passed.
+[2025-06-11 18:26:10.444176] Running Score: 0/8
+
+[2025-06-11 18:26:10.444195] Evaluating test08 with the submitted solution.
+[2025-06-11 18:26:10.444975] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test08/gcd.bin'.
+[2025-06-11 18:26:10.554461] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:10.554490] Test not passed.
+[2025-06-11 18:26:10.554501] Running Score: 0/9
+
+[2025-06-11 18:26:10.554519] Evaluating test09 with the submitted solution.
+[2025-06-11 18:26:10.555307] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test09/harm.bin'.
+[2025-06-11 18:26:10.662726] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:10.662757] Test not passed.
+[2025-06-11 18:26:10.662768] Running Score: 0/10
+
+[2025-06-11 18:26:10.662787] Evaluating test10 with the submitted solution.
+[2025-06-11 18:26:10.663698] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test10/lcon.bin'.
+[2025-06-11 18:26:10.763385] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:10.763416] Test not passed.
+[2025-06-11 18:26:10.763450] Running Score: 0/11
+
+[2025-06-11 18:26:10.763470] Evaluating test11 with the submitted solution.
+[2025-06-11 18:26:10.764336] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test11/listrev.bin'.
+[2025-06-11 18:26:10.862716] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:10.862752] Test not passed.
+[2025-06-11 18:26:10.862769] Running Score: 0/12
+
+[2025-06-11 18:26:10.862791] Evaluating test12 with the submitted solution.
+[2025-06-11 18:26:10.863590] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test12/matinv.bin'.
+[2025-06-11 18:26:10.970627] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:10.970676] Test not passed.
+[2025-06-11 18:26:10.970699] Running Score: 0/13
+
+[2025-06-11 18:26:10.970731] Evaluating test13 with the submitted solution.
+[2025-06-11 18:26:10.971759] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test13/tree.bin'.
+[2025-06-11 18:26:11.069647] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:11.069676] Test not passed.
+[2025-06-11 18:26:11.069688] Running Score: 0/14
+
+[2025-06-11 18:26:11.069707] Evaluating test14 with the submitted solution.
+[2025-06-11 18:26:11.070529] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test14/tree2.bin'.
+[2025-06-11 18:26:11.174567] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:11.174607] Test not passed.
+[2025-06-11 18:26:11.174622] Running Score: 0/15
+
+[2025-06-11 18:26:11.174647] Evaluating test15 with the submitted solution.
+[2025-06-11 18:26:11.175750] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test15/tree3.bin'.
+[2025-06-11 18:26:11.297304] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:11.297340] Test not passed.
+[2025-06-11 18:26:11.297355] Running Score: 0/16
+
+[2025-06-11 18:26:11.297457] Evaluating test16 with the submitted solution.
+[2025-06-11 18:26:11.298572] Running '/home/solution/njvm/njvm --stack 64 --heap 8192 /home/tests/test16/twodim.bin'.
+[2025-06-11 18:26:11.408661] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> Keine Dateiendung gefunden.
+[2025-06-11 18:26:11.408701] Test not passed.
+[2025-06-11 18:26:11.408742] Running Score: 0/17
+
+[2025-06-11 18:26:11.408857] Evaluating test17 with the submitted solution.
+[2025-06-11 18:26:11.410018] Running '/home/solution/njvm/njvm /home/tests/test17/heap_test1.bin'.
+[2025-06-11 18:26:11.410049] Heaplimit (with ulimit -SHd) is 9000.
+[2025-06-11 18:26:11.515100] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-06-11 18:26:11.515164] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test17/heap_test1.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+[2025-06-11 18:26:11.515194] Output (stderr) of '/home/solution/njvm/njvm /home/tests/test17/heap_test1.bin' (Limited to 50 lines/10000 characters):
+malloc fehlgeschlagen
+[2025-06-11 18:26:11.515221] Test not passed.
+[2025-06-11 18:26:11.515236] Running Score: 0/18
+
+[2025-06-11 18:26:11.515642] Evaluating test18 with the submitted solution.
+[2025-06-11 18:26:11.516659] Running '/home/solution/njvm/njvm --stack 64 --heap 1800 /home/tests/test18/heap_test2.bin'.
+[2025-06-11 18:26:11.516702] Heaplimit (with ulimit -SHd) is 2000.
+[2025-06-11 18:26:11.630948] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 18:26:11.630987] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 1800 /home/tests/test18/heap_test2.bin' (Limited to 50 lines/10000 characters):
+bash: line 2:   176 Segmentation fault      /home/solution/njvm/njvm --stack 64 --heap 1800 /home/tests/test18/heap_test2.bin
+[2025-06-11 18:26:11.631010] Test not passed.
+[2025-06-11 18:26:11.631021] Running Score: 0/19
+
+[2025-06-11 18:26:11.631039] Evaluating test19 with the submitted solution.
+[2025-06-11 18:26:11.631809] Running '/home/solution/njvm/njvm --stack 64 --heap 32768 /home/tests/test19/heap_test3.bin'.
+[2025-06-11 18:26:11.631838] Heaplimit (with ulimit -SHd) is 34000.
+[2025-06-11 18:26:11.760647] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-06-11 18:26:11.760704] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 32768 /home/tests/test19/heap_test3.bin' (Limited to 50 lines/10000 characters):
+malloc fehlgeschlagen
+[2025-06-11 18:26:11.760742] Test not passed.
+[2025-06-11 18:26:11.760764] Running Score: 0/20
+
+[2025-06-11 18:26:11.760798] Evaluating test20 with the submitted solution.
+[2025-06-11 18:26:11.761907] Running '/home/solution/njvm/njvm --gcpurge /home/tests/test20/heap_test1.bin'.
+[2025-06-11 18:26:11.761955] Heaplimit (with ulimit -SHd) is 9000.
+[2025-06-11 18:26:11.863190] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-06-11 18:26:11.863232] Output (stdout) of '/home/solution/njvm/njvm --gcpurge /home/tests/test20/heap_test1.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+Keine Dateiendung gefunden.
+[2025-06-11 18:26:11.863249] Output (stderr) of '/home/solution/njvm/njvm --gcpurge /home/tests/test20/heap_test1.bin' (Limited to 50 lines/10000 characters):
+malloc fehlgeschlagen
+[2025-06-11 18:26:11.863268] Test not passed.
+[2025-06-11 18:26:11.863284] Running Score: 0/21
+
+[2025-06-11 18:26:11.863302] Evaluating test21 with the submitted solution.
+[2025-06-11 18:26:11.864114] Running '/home/solution/njvm/njvm --stack 64 --gcpurge --heap 2000 /home/tests/test21/heap_test2.bin'.
+[2025-06-11 18:26:11.864139] Heaplimit (with ulimit -SHd) is 2200.
+[2025-06-11 18:26:11.977040] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-06-11 18:26:11.977079] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --gcpurge --heap 2000 /home/tests/test21/heap_test2.bin' (Limited to 50 lines/10000 characters):
+bash: line 2:   197 Segmentation fault      /home/solution/njvm/njvm --stack 64 --gcpurge --heap 2000 /home/tests/test21/heap_test2.bin
+[2025-06-11 18:26:11.977100] Test not passed.
+[2025-06-11 18:26:11.977111] Running Score: 0/22
+
+[2025-06-11 18:26:11.977130] Evaluating test22 with the submitted solution.
+[2025-06-11 18:26:11.977858] Running '/home/solution/njvm/njvm --stack 64 --heap 32768 --gcpurge /home/tests/test22/heap_test3.bin'.
+[2025-06-11 18:26:11.977887] Heaplimit (with ulimit -SHd) is 34000.
+[2025-06-11 18:26:12.079866] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-06-11 18:26:12.079941] Output (stderr) of '/home/solution/njvm/njvm --stack 64 --heap 32768 --gcpurge /home/tests/test22/heap_test3.bin' (Limited to 50 lines/10000 characters):
+malloc fehlgeschlagen
+[2025-06-11 18:26:12.079969] Test not passed.
+[2025-06-11 18:26:12.079985] Running Score: 0/23
+
+[2025-06-11 18:26:12.080004] Evaluating test23 with the submitted solution.
+[2025-06-11 18:26:12.080754] Running '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test23/factor2.bin'.
+[2025-06-11 18:26:12.186614] Both the reference solution and the submission exited with an exit code != 0.
+[2025-06-11 18:26:12.186651] The reference solution exited with exit code 1, submission exited with 1.
+[2025-06-11 18:26:12.186684] Test passed.
+[2025-06-11 18:26:12.186707] Running Score: 1/24
+
+[2025-06-11 18:26:12.186738] Evaluating test24 with the submitted solution.
+[2025-06-11 18:26:12.187471] Running '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test24/heap_test1.bin'.
+[2025-06-11 18:26:12.285365] Both the reference solution and the submission exited with an exit code != 0.
+[2025-06-11 18:26:12.285399] The reference solution exited with exit code 1, submission exited with 1.
+[2025-06-11 18:26:12.285422] Test passed.
+[2025-06-11 18:26:12.285436] Running Score: 2/25
+
+[2025-06-11 18:26:12.285456] Evaluating test25 with the submitted solution.
+[2025-06-11 18:26:12.286645] Running '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test25/heap_test2.bin'.
+[2025-06-11 18:26:12.400785] Both the reference solution and the submission exited with an exit code != 0.
+[2025-06-11 18:26:12.400832] The reference solution exited with exit code 1, submission exited with 1.
+[2025-06-11 18:26:12.400863] Test passed.
+[2025-06-11 18:26:12.400878] Running Score: 3/26
+
+[2025-06-11 18:26:12.400896] Evaluating test26 with the submitted solution.
+[2025-06-11 18:26:12.401636] Running '/home/solution/njvm/njvm --stack 64 --heap 1 /home/tests/test26/heap_test3.bin'.
+[2025-06-11 18:26:12.507414] Both the reference solution and the submission exited with an exit code != 0.
+[2025-06-11 18:26:12.507446] The reference solution exited with exit code 1, submission exited with 1.
+[2025-06-11 18:26:12.507464] Test passed.
+[2025-06-11 18:26:12.507474] Running Score: 4/27
+
+[2025-06-11 18:26:12.507506] Final score: 4/27 (14%). 
+[2025-06-11 18:26:12.507657] 62% are needed to pass.
+[2025-06-11 18:26:12.697064] You have NOT PASSED this assignment.
+[2025-06-11 18:26:12.697356] You can try again. Deadline: 14.07.2025 00:05
+

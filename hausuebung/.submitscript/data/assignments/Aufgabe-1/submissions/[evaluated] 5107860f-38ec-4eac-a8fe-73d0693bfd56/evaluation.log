@@ -1,0 +1,912 @@
+[2025-04-18 20:16:05.169587] Start of evaluation log for submission '5107860f-38ec-4eac-a8fe-73d0693bfd56'.
+[2025-04-18 20:16:05.169708] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-04-18 20:16:05.184066] Preparing the sandbox
+[2025-04-18 20:16:05.759942] Unpacking submission in sandbox
+[2025-04-18 20:16:06.101622] Building the test subject
+[2025-04-18 20:16:06.102096] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-04-18 20:16:06.514071] Build log:
+gcc -g -Wall -std=c99 -pedantic -o njvm src/njvm.c
+[2025-04-18 20:16:06.637666] Beginning evaluation.
+[2025-04-18 20:16:06.637830] Evaluating test00 with the submitted solution.
+[2025-04-18 20:16:06.638754] Running '/home/solution/njvm/njvm /home/tests/test00/test00.bin'.
+[2025-04-18 20:16:06.752834] Outputs match.
+[2025-04-18 20:16:06.752861] Test passed.
+[2025-04-18 20:16:06.752873] Running Score: 1/1
+
+[2025-04-18 20:16:06.752912] Evaluating test01 with the submitted solution.
+[2025-04-18 20:16:06.753902] Running '/home/solution/njvm/njvm /home/tests/test01/test01.bin'.
+[2025-04-18 20:16:06.868188] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,10
+< 42
+---
+> push: stack[0] = 42
+> sp=1
+> pop: stack[0] = 42
+> pop *stack_pointer= 0
+> 42push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+[2025-04-18 20:16:06.868305] Test not passed.
+[2025-04-18 20:16:06.868322] Running Score: 1/2
+
+[2025-04-18 20:16:06.868344] Evaluating test02 with the submitted solution.
+[2025-04-18 20:16:06.869178] Running '/home/solution/njvm/njvm /home/tests/test02/test02.bin'.
+[2025-04-18 20:16:06.983988] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,10
+< -42
+---
+> push: stack[0] = -42
+> sp=1
+> pop: stack[0] = -42
+> pop *stack_pointer= 0
+> -42push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+[2025-04-18 20:16:06.984149] Test not passed.
+[2025-04-18 20:16:06.984181] Running Score: 1/3
+
+[2025-04-18 20:16:06.984224] Evaluating test03 with the submitted solution.
+[2025-04-18 20:16:06.985370] Running '/home/solution/njvm/njvm /home/tests/test03/test03.bin'.
+[2025-04-18 20:16:07.104061] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,19
+< 300
+---
+> push: stack[0] = 100
+> push: stack[1] = 200
+> sp=2
+> pop: stack[1] = 200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 100
+> pop *stack_pointer= 0
+> push: stack[0] = 300
+> 200 + 100 = 300
+> sp=1
+> pop: stack[0] = 300
+> pop *stack_pointer= 0
+> 300push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+[2025-04-18 20:16:07.104212] Test not passed.
+[2025-04-18 20:16:07.104235] Running Score: 1/4
+
+[2025-04-18 20:16:07.104263] Evaluating test04 with the submitted solution.
+[2025-04-18 20:16:07.105073] Running '/home/solution/njvm/njvm /home/tests/test04/test04.bin'.
+[2025-04-18 20:16:07.230029] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,19
+< -100
+---
+> push: stack[0] = 100
+> push: stack[1] = 200
+> sp=2
+> pop: stack[1] = 200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 100
+> pop *stack_pointer= 0
+> push: stack[0] = -100
+> 100 - 200 = -100
+> sp=1
+> pop: stack[0] = -100
+> pop *stack_pointer= 0
+> -100push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+[2025-04-18 20:16:07.230070] Test not passed.
+[2025-04-18 20:16:07.230082] Running Score: 1/5
+
+[2025-04-18 20:16:07.230219] Evaluating test05 with the submitted solution.
+[2025-04-18 20:16:07.232247] Running '/home/solution/njvm/njvm /home/tests/test05/test05.bin'.
+[2025-04-18 20:16:07.350456] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,73
+< 20000
+< -20000
+< -20000
+< 20000
+---
+> push: stack[0] = 100
+> push: stack[1] = 200
+> sp=2
+> pop: stack[1] = 200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 100
+> pop *stack_pointer= 0
+> push: stack[0] = 20000
+> 200 * 100 = 20000
+> sp=1
+> pop: stack[0] = 20000
+> pop *stack_pointer= 0
+> 20000push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+> push: stack[0] = 100
+> push: stack[1] = -200
+> sp=2
+> pop: stack[1] = -200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 100
+> pop *stack_pointer= 0
+> push: stack[0] = -20000
+> -200 * 100 = -20000
+> sp=1
+> pop: stack[0] = -20000
+> pop *stack_pointer= 0
+> -20000push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+> push: stack[0] = -100
+> push: stack[1] = 200
+> sp=2
+> pop: stack[1] = 200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = -100
+> pop *stack_pointer= 0
+[2025-04-18 20:16:07.350548] Test not passed.
+[2025-04-18 20:16:07.350573] Running Score: 1/6
+
+[2025-04-18 20:16:07.350595] Evaluating test06 with the submitted solution.
+[2025-04-18 20:16:07.351452] Running '/home/solution/njvm/njvm /home/tests/test06/test06.bin'.
+[2025-04-18 20:16:07.481556] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,73
+< 2
+< -2
+< -2
+< 2
+---
+> push: stack[0] = 65712
+> push: stack[1] = 200
+> sp=2
+> pop: stack[1] = 200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 65712
+> pop *stack_pointer= 0
+> push: stack[0] = 328
+> 65712 / 200 = 328
+> sp=1
+> pop: stack[0] = 328
+> pop *stack_pointer= 0
+> 328push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+> push: stack[0] = 65712
+> push: stack[1] = -200
+> sp=2
+> pop: stack[1] = -200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 65712
+> pop *stack_pointer= 0
+> push: stack[0] = -328
+> 65712 / -200 = -328
+> sp=1
+> pop: stack[0] = -328
+> pop *stack_pointer= 0
+> -328push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+> push: stack[0] = -65712
+> push: stack[1] = 200
+> sp=2
+> pop: stack[1] = 200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = -65712
+> pop *stack_pointer= 0
+[2025-04-18 20:16:07.481673] Test not passed.
+[2025-04-18 20:16:07.481701] Running Score: 1/7
+
+[2025-04-18 20:16:07.481734] Evaluating test07 with the submitted solution.
+[2025-04-18 20:16:07.483062] Running '/home/solution/njvm/njvm /home/tests/test07/test07.bin'.
+[2025-04-18 20:16:07.601992] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,73
+< 32
+< 32
+< -32
+< -32
+---
+> push: stack[0] = 65712
+> push: stack[1] = 200
+> sp=2
+> pop: stack[1] = 200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 65712
+> pop *stack_pointer= 0
+> push: stack[0] = 112
+> 65712 - 200 = 112
+> sp=1
+> pop: stack[0] = 112
+> pop *stack_pointer= 0
+> 112push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+> push: stack[0] = 65712
+> push: stack[1] = -200
+> sp=2
+> pop: stack[1] = -200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 65712
+> pop *stack_pointer= 0
+> push: stack[0] = 112
+> 65712 - -200 = 112
+> sp=1
+> pop: stack[0] = 112
+> pop *stack_pointer= 0
+> 112push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+> push: stack[0] = -65712
+> push: stack[1] = 200
+> sp=2
+> pop: stack[1] = 200
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = -65712
+> pop *stack_pointer= 0
+[2025-04-18 20:16:07.602061] Test not passed.
+[2025-04-18 20:16:07.602076] Running Score: 1/8
+
+[2025-04-18 20:16:07.602094] Evaluating test08 with the submitted solution.
+[2025-04-18 20:16:07.602990] Running '/home/solution/njvm/njvm /home/tests/test08/test08.bin'.
+[2025-04-18 20:16:07.729593] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,28
+< 8421000
+---
+> push: stack[0] = 16384
+> push: stack[1] = 16384
+> sp=2
+> pop: stack[1] = 16384
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 16384
+> pop *stack_pointer= 0
+> push: stack[0] = 32768
+> 16384 + 16384 = 32768
+> push: stack[1] = 8257672
+> sp=2
+> pop: stack[1] = 8257672
+> pop *stack_pointer= 1
+> sp=1
+> pop: stack[0] = 32768
+> pop *stack_pointer= 0
+> push: stack[0] = 8290440
+> 8257672 + 32768 = 8290440
+> sp=1
+> pop: stack[0] = 8290440
+> pop *stack_pointer= 0
+> 8290440push: stack[0] = 10
+> sp=1
+> pop: stack[0] = 10
+> pop *stack_pointer= 0
+> 
+[2025-04-18 20:16:07.729700] Test not passed.
+[2025-04-18 20:16:07.729715] Running Score: 1/9
+
+[2025-04-18 20:16:07.729755] Evaluating test09 with the submitted solution.
+[2025-04-18 20:16:07.730620] Running '/home/solution/njvm/njvm /home/tests/test09/test09.bin'.
+[2025-04-18 20:16:07.833469] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,99
+< 210
+---
+> push: stack[0] = 0
+> push: stack[1] = 2
+> push: stack[2] = -3
+> asf n= 3
+> push: stack[3] = 0
+> asf frame_p = 4, stack_pointer = 7
+> push: stack[7] = 1
+> popl n = 0
+> sp=8
+> pop: stack[7] = 1
+> pop *stack_pointer= 7
+> push: stack[7] = -5
+> popl n = 1
+> sp=8
+> pop: stack[7] = -5
+> pop *stack_pointer= 7
+> push: stack[7] = 7
+> popl n = 2
+> sp=8
+> pop: stack[7] = 7
+> pop *stack_pointer= 7
+> pushl n = -2
+> frame_p pushl=4
+> stack_p pushl=7
+> push: stack[7] = -3
+> pushl n = -3
+> frame_p pushl=4
+> stack_p pushl=8
+> push: stack[8] = 2
+> sp=9
+> pop: stack[8] = 2
+> pop *stack_pointer= 8
+> sp=8
+> pop: stack[7] = -3
+> pop *stack_pointer= 7
+> push: stack[7] = -6
+> 2 * -3 = -6
+> pushl n = -4
+> frame_p pushl=4
+> stack_p pushl=8
+> push: stack[8] = 0
+> sp=9
+> pop: stack[8] = 0
+> pop *stack_pointer= 8
+> sp=8
+> pop: stack[7] = -6
+> pop *stack_pointer= 7
+[2025-04-18 20:16:07.833527] Test not passed.
+[2025-04-18 20:16:07.833542] Running Score: 1/10
+
+[2025-04-18 20:16:07.833558] Evaluating test10 with the submitted solution.
+[2025-04-18 20:16:07.834358] Running '/home/solution/njvm/njvm /home/tests/test10/test10.bin'.
+[2025-04-18 20:16:07.945238] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2,23
+> n=37
+> counter call=0
+> push: stack[0] = 0
+> call rucksprung=0
+> call instruction_pointer=37
+> asf n= 0
+> push: stack[1] = 0
+> asf frame_p = 2, stack_pointer = 2
+> stack_pointer rsf=2, frame_p rsf=2
+> sp=2
+> pop: stack[1] = 0
+> pop *stack_pointer= 1
+> stack_pointer rsf=1, frame_p rsf=0
+> ret instruction_pointer=0
+> n=33
+> counter call=1
+> push: stack[1] = 1
+> call rucksprung=1
+> call instruction_pointer=33
+> asf n= 0
+> push: stack[2] = 0
+> asf frame_p = 3, stack_pointer = 3
+[2025-04-18 20:16:07.945298] Test not passed.
+[2025-04-18 20:16:07.945316] Running Score: 1/11
+
+[2025-04-18 20:16:07.945334] Evaluating test11 with the submitted solution.
+[2025-04-18 20:16:07.946432] Running '/home/solution/njvm/njvm /home/tests/test11/test11.bin'.
+[2025-04-18 20:16:08.048654] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-18 20:16:08.048809] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test11/test11.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 4
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 6
+push: stack[6] = 1
+push: stack[7] = 2
+sp=8
+pop: stack[7] = 2
+pop *stack_pointer= 7
+sp=7
+pop: stack[6] = 1
+pop *stack_pointer= 6
+A ist größerpush: stack[6] = 1
+push: stack[7] = 2
+push: stack[8] = 1
+lt stack[0] : 0
+lt stack[1] : 0
+lt stack[2] : 0
+lt stack[3] : 0
+lt stack[4] : 0
+lt stack[5] : 0
+lt stack[6] : 1
+lt stack[7] : 2
+lt stack[8] : 1
+popl n = 0
+sp=9
+pop: stack[8] = 1
+pop *stack_pointer= 8
+push: stack[8] = 0
+push: stack[9] = 6
+sp=10
+pop: stack[9] = 6
+pop *stack_pointer= 9
+sp=9
+pop: stack[8] = 0
+pop *stack_pointer= 8
+push: stack[8] = 0
+push: stack[9] = 6
+push: stack[10] = 0
+ge stack[0] : 0
+ge stack[1] : 0
+ge stack[2] : 1
+ge stack[3] : 0
+ge stack[4] : 0
+ge stack[5] : 0
+[2025-04-18 20:16:08.048882] Test not passed.
+[2025-04-18 20:16:08.048898] Running Score: 1/12
+
+[2025-04-18 20:16:08.048917] Evaluating test12 with the submitted solution.
+[2025-04-18 20:16:08.050342] Running '/home/solution/njvm/njvm /home/tests/test12/test12.bin'.
+[2025-04-18 20:16:13.062689] Failed test due to timeout.
+[2025-04-18 20:16:13.063039] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test12/test12.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 1
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 3
+push: stack[3] = 10
+popl n = 0
+sp=4
+pop: stack[3] = 10
+pop *stack_pointer= 3
+pushl n = 0
+frame_p pushl=2
+stack_p pushl=3
+push: stack[3] = 10
+n=51
+counter call=41
+push: stack[4] = 41
+call rucksprung=41
+call instruction_pointer=51
+asf n= 0
+push: stack[5] = 2
+asf frame_p = 6, stack_pointer = 6
+pushl n = -3
+frame_p pushl=6
+stack_p pushl=6
+push: stack[6] = 10
+push: stack[7] = 0
+sp=8
+pop: stack[7] = 0
+pop *stack_pointer= 7
+sp=7
+pop: stack[6] = 10
+pop *stack_pointer= 6
+push: stack[6] = 10
+push: stack[7] = 0
+push: stack[8] = 0
+eq stack[0] : 0
+eq stack[1] : 0
+eq stack[2] : 10
+eq stack[3] : 10
+eq stack[4] : 41
+eq stack[5] : 2
+eq stack[6] : 10
+eq stack[7] : 0
+Brf stack[7] = 55
+Brf = 55
+[2025-04-18 20:16:13.064264] Test not passed.
+[2025-04-18 20:16:13.064302] Running Score: 1/13
+
+[2025-04-18 20:16:13.064612] Evaluating test13 with the submitted solution.
+[2025-04-18 20:16:13.065964] Running '/home/solution/njvm/njvm /home/tests/test13/test13.bin'.
+[2025-04-18 20:16:18.998571] Failed test due to timeout.
+[2025-04-18 20:16:22.421510] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test13/test13.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 1
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 3
+push: stack[3] = 10
+popl n = 0
+sp=4
+pop: stack[3] = 10
+pop *stack_pointer= 3
+pushl n = 0
+frame_p pushl=2
+stack_p pushl=3
+push: stack[3] = 10
+n=51
+counter call=41
+push: stack[4] = 41
+call rucksprung=41
+call instruction_pointer=51
+asf n= 1
+push: stack[5] = 2
+asf frame_p = 6, stack_pointer = 7
+push: stack[7] = 1
+popl n = 0
+sp=8
+pop: stack[7] = 1
+pop *stack_pointer= 7
+pushl n = -3
+frame_p pushl=6
+stack_p pushl=7
+push: stack[7] = 10
+push: stack[8] = 0
+gt *stack_pointer= 9
+sp=9
+pop: stack[8] = 0
+pop *stack_pointer= 8
+gt a= 0
+sp=8
+pop: stack[7] = 10
+pop *stack_pointer= 7
+gt b= 10
+push: stack[7] = 10
+push: stack[8] = 0
+push: stack[9] = 1
+gt stack[0] : 0
+gt stack[1] : 0
+[2025-04-18 20:16:22.489318] Test not passed.
+[2025-04-18 20:16:22.489665] Running Score: 1/14
+
+[2025-04-18 20:16:22.489735] Evaluating test14 with the submitted solution.
+[2025-04-18 20:16:22.492880] Running '/home/solution/njvm/njvm /home/tests/test14/test14.bin'.
+[2025-04-18 20:16:27.968652] Failed test due to timeout.
+[2025-04-18 20:16:29.720223] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test14/test14.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 2
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 4
+push: stack[4] = 10
+popl n = 0
+sp=5
+pop: stack[4] = 10
+pop *stack_pointer= 4
+push: stack[4] = 0
+popl n = 1
+sp=5
+pop: stack[4] = 0
+pop *stack_pointer= 4
+pushl n = 1
+frame_p pushl=2
+stack_p pushl=4
+push: stack[4] = 0
+pushl n = 0
+frame_p pushl=2
+stack_p pushl=5
+push: stack[5] = 10
+sp=6
+pop: stack[5] = 10
+pop *stack_pointer= 5
+sp=5
+pop: stack[4] = 0
+pop *stack_pointer= 4
+push: stack[4] = 0
+push: stack[5] = 10
+push: stack[6] = 1
+le stack[0] : 0
+le stack[1] : 0
+le stack[2] : 10
+le stack[3] : 0
+le stack[4] : 0
+le stack[5] : 10
+le stack[6] : 1
+Brt = 43
+pushl n = 1
+frame_p pushl=2
+stack_p pushl=6
+push: stack[6] = 0
+n=62
+counter call=44
+[2025-04-18 20:16:29.742065] Test not passed.
+[2025-04-18 20:16:29.742119] Running Score: 1/15
+
+[2025-04-18 20:16:29.742142] Evaluating test15 with the submitted solution.
+[2025-04-18 20:16:29.744131] Running '/home/solution/njvm/njvm /home/tests/test15/test15.bin'.
+[2025-04-18 20:16:35.216357] Failed test due to timeout.
+[2025-04-18 20:16:36.628521] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test15/test15.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 2
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 4
+push: stack[4] = 10
+popl n = 0
+sp=5
+pop: stack[4] = 10
+pop *stack_pointer= 4
+push: stack[4] = 0
+popl n = 1
+sp=5
+pop: stack[4] = 0
+pop *stack_pointer= 4
+pushl n = 1
+frame_p pushl=2
+stack_p pushl=4
+push: stack[4] = 0
+pushl n = 0
+frame_p pushl=2
+stack_p pushl=5
+push: stack[5] = 10
+sp=6
+pop: stack[5] = 10
+pop *stack_pointer= 5
+sp=5
+pop: stack[4] = 0
+pop *stack_pointer= 4
+push: stack[4] = 0
+push: stack[5] = 10
+push: stack[6] = 1
+le stack[0] : 0
+le stack[1] : 0
+le stack[2] : 10
+le stack[3] : 0
+le stack[4] : 0
+le stack[5] : 10
+le stack[6] : 1
+Brt = 43
+pushl n = 1
+frame_p pushl=2
+stack_p pushl=6
+push: stack[6] = 0
+n=62
+counter call=44
+[2025-04-18 20:16:36.655954] Test not passed.
+[2025-04-18 20:16:36.656040] Running Score: 1/16
+
+[2025-04-18 20:16:36.656119] Evaluating test16 with the submitted solution.
+[2025-04-18 20:16:36.660262] Running '/home/solution/njvm/njvm /home/tests/test16/test16.bin'.
+[2025-04-18 20:16:42.044238] Failed test due to timeout.
+[2025-04-18 20:16:43.311051] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test16/test16.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 1
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 3
+push: stack[3] = 1
+popl n = 0
+sp=4
+pop: stack[3] = 1
+pop *stack_pointer= 3
+pushl n = 0
+frame_p pushl=2
+stack_p pushl=3
+push: stack[3] = 1
+push: stack[4] = 32
+sp=5
+pop: stack[4] = 32
+pop *stack_pointer= 4
+sp=4
+pop: stack[3] = 1
+pop *stack_pointer= 3
+push: stack[3] = 1
+push: stack[4] = 32
+push: stack[5] = 1
+le stack[0] : 0
+le stack[1] : 0
+le stack[2] : 1
+le stack[3] : 1
+le stack[4] : 32
+le stack[5] : 1
+Brt = 41
+push: stack[5] = 110
+n=18
+counter call=42
+push: stack[6] = 42
+call rucksprung=42
+call instruction_pointer=18
+asf n= 0
+push: stack[7] = 2
+asf frame_p = 8, stack_pointer = 8
+pushl n = -3
+frame_p pushl=8
+stack_p pushl=8
+push: stack[8] = 110
+sp=9
+pop: stack[8] = 110
+[2025-04-18 20:16:43.330140] Test not passed.
+[2025-04-18 20:16:43.330197] Running Score: 1/17
+
+[2025-04-18 20:16:43.330356] Evaluating test17 with the submitted solution.
+[2025-04-18 20:16:43.332953] Running '/home/solution/njvm/njvm /home/tests/test17/test17.bin'.
+[2025-04-18 20:16:48.569601] Failed test due to timeout.
+[2025-04-18 20:16:49.455212] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test17/test17.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 1
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 3
+push: stack[3] = 1
+popl n = 0
+sp=4
+pop: stack[3] = 1
+pop *stack_pointer= 3
+pushl n = 0
+frame_p pushl=2
+stack_p pushl=3
+push: stack[3] = 1
+push: stack[4] = 32
+sp=5
+pop: stack[4] = 32
+pop *stack_pointer= 4
+sp=4
+pop: stack[3] = 1
+pop *stack_pointer= 3
+push: stack[3] = 1
+push: stack[4] = 32
+push: stack[5] = 1
+le stack[0] : 0
+le stack[1] : 0
+le stack[2] : 1
+le stack[3] : 1
+le stack[4] : 32
+le stack[5] : 1
+Brt = 41
+push: stack[5] = 110
+n=18
+counter call=42
+push: stack[6] = 42
+call rucksprung=42
+call instruction_pointer=18
+asf n= 0
+push: stack[7] = 2
+asf frame_p = 8, stack_pointer = 8
+pushl n = -3
+frame_p pushl=8
+stack_p pushl=8
+push: stack[8] = 110
+sp=9
+pop: stack[8] = 110
+[2025-04-18 20:16:49.469929] Test not passed.
+[2025-04-18 20:16:49.470069] Running Score: 1/18
+
+[2025-04-18 20:16:49.470407] Evaluating test18 with the submitted solution.
+[2025-04-18 20:16:49.472358] Running '/home/solution/njvm/njvm /home/tests/test18/test18.bin'.
+[2025-04-18 20:16:49.669127] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-18 20:16:49.669318] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test18/test18.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 0
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 2
+push: stack[2] = 3
+push: stack[3] = 4
+n=50
+counter call=40
+push: stack[4] = 40
+call rucksprung=40
+call instruction_pointer=50
+asf n= 0
+push: stack[5] = 2
+asf frame_p = 6, stack_pointer = 6
+pushl n = -4
+frame_p pushl=6
+stack_p pushl=6
+push: stack[6] = 3
+push: stack[7] = 0
+sp=8
+pop: stack[7] = 0
+pop *stack_pointer= 7
+sp=7
+pop: stack[6] = 3
+pop *stack_pointer= 6
+push: stack[6] = 3
+push: stack[7] = 0
+push: stack[8] = 0
+eq stack[0] : 0
+eq stack[1] : 0
+eq stack[2] : 3
+eq stack[3] : 4
+eq stack[4] : 40
+eq stack[5] : 2
+eq stack[6] : 3
+eq stack[7] : 0
+Brf stack[7] = 54
+Brf = 54
+New Brf = 61
+pushl n = -3
+frame_p pushl=6
+stack_p pushl=7
+push: stack[7] = 4
+push: stack[8] = 0
+sp=9
+[2025-04-18 20:16:49.669365] Test not passed.
+[2025-04-18 20:16:49.669376] Running Score: 1/19
+
+[2025-04-18 20:16:49.669395] Evaluating test19 with the submitted solution.
+[2025-04-18 20:16:49.670169] Running '/home/solution/njvm/njvm /home/tests/test19/test19.bin'.
+[2025-04-18 20:16:54.898679] Failed test due to timeout.
+[2025-04-18 20:16:55.990815] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test19/test19.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n=37
+counter call=0
+push: stack[0] = 0
+call rucksprung=0
+call instruction_pointer=37
+asf n= 2
+push: stack[1] = 0
+asf frame_p = 2, stack_pointer = 4
+push: stack[4] = 51
+popl n = 0
+sp=5
+pop: stack[4] = 51
+pop *stack_pointer= 4
+push: stack[4] = 221
+popl n = 1
+sp=5
+pop: stack[4] = 221
+pop *stack_pointer= 4
+pushl n = 0
+frame_p pushl=2
+stack_p pushl=4
+push: stack[4] = 51
+pushl n = 1
+frame_p pushl=2
+stack_p pushl=5
+push: stack[5] = 221
+*ne stack_pointer= 6
+sp=6
+pop: stack[5] = 221
+pop *stack_pointer= 5
+ne a = 221
+sp=5
+pop: stack[4] = 51
+pop *stack_pointer= 4
+ne b = 51
+Sind nicht gleich
+ne *stack_pointer= 4
+push: stack[4] = 51
+ne *stack_pointer= 5
+push: stack[5] = 221
+ne *stack_pointer= 6
+push: stack[6] = 1
+ne *stack_pointer= 7
+ne stack[0] : 0
+ne stack[1] : 0
+ne stack[2] : 51
+ne stack[3] : 221
+ne stack[4] : 51
+ne stack[5] : 221
+[2025-04-18 20:16:56.008059] Test not passed.
+[2025-04-18 20:16:56.008213] Running Score: 1/20
+
+[2025-04-18 20:16:56.008773] Final score: 1/20 (5%). 
+[2025-04-18 20:16:56.009186] 50% are needed to pass.
+[2025-04-18 20:16:56.224563] You have NOT PASSED this assignment.
+[2025-04-18 20:16:56.225026] You can try again. Deadline: 01.06.2025 00:05
+

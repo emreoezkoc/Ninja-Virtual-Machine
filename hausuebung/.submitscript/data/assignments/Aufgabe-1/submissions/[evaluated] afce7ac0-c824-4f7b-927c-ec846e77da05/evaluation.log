@@ -1,0 +1,310 @@
+[2025-04-21 19:27:31.151166] Start of evaluation log for submission 'afce7ac0-c824-4f7b-927c-ec846e77da05'.
+[2025-04-21 19:27:31.151297] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-04-21 19:27:31.163396] Preparing the sandbox
+[2025-04-21 19:27:31.688647] Unpacking submission in sandbox
+[2025-04-21 19:27:32.032976] Building the test subject
+[2025-04-21 19:27:32.033300] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-04-21 19:27:32.381962] Build log:
+gcc -g -Wall -std=c99 -pedantic -o njvm src/njvm.c
+[2025-04-21 19:27:32.508991] Beginning evaluation.
+[2025-04-21 19:27:32.509106] Evaluating test00 with the submitted solution.
+[2025-04-21 19:27:32.509998] Running '/home/solution/njvm/njvm /home/tests/test00/test00.bin'.
+[2025-04-21 19:27:32.626825] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:32.626852] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test00/test00.bin' available.
+[2025-04-21 19:27:32.626863] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test00/test00.bin' available.
+[2025-04-21 19:27:32.626878] Test not passed.
+[2025-04-21 19:27:32.626892] Running Score: 0/1
+
+[2025-04-21 19:27:32.626911] Evaluating test01 with the submitted solution.
+[2025-04-21 19:27:32.628294] Running '/home/solution/njvm/njvm /home/tests/test01/test01.bin'.
+[2025-04-21 19:27:32.744845] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:32.744875] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test01/test01.bin' available.
+[2025-04-21 19:27:32.744889] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test01/test01.bin' available.
+[2025-04-21 19:27:32.744910] Test not passed.
+[2025-04-21 19:27:32.744920] Running Score: 0/2
+
+[2025-04-21 19:27:32.744935] Evaluating test02 with the submitted solution.
+[2025-04-21 19:27:32.746001] Running '/home/solution/njvm/njvm /home/tests/test02/test02.bin'.
+[2025-04-21 19:27:32.878371] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:32.878410] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test02/test02.bin' available.
+[2025-04-21 19:27:32.878454] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test02/test02.bin' available.
+[2025-04-21 19:27:32.878520] Test not passed.
+[2025-04-21 19:27:32.878535] Running Score: 0/3
+
+[2025-04-21 19:27:32.878587] Evaluating test03 with the submitted solution.
+[2025-04-21 19:27:32.879429] Running '/home/solution/njvm/njvm /home/tests/test03/test03.bin'.
+[2025-04-21 19:27:32.982230] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:32.982260] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test03/test03.bin' available.
+[2025-04-21 19:27:32.982272] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test03/test03.bin' available.
+[2025-04-21 19:27:32.982288] Test not passed.
+[2025-04-21 19:27:32.982298] Running Score: 0/4
+
+[2025-04-21 19:27:32.982315] Evaluating test04 with the submitted solution.
+[2025-04-21 19:27:32.983224] Running '/home/solution/njvm/njvm /home/tests/test04/test04.bin'.
+[2025-04-21 19:27:33.100930] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:33.100974] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test04/test04.bin' available.
+[2025-04-21 19:27:33.100992] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test04/test04.bin' available.
+[2025-04-21 19:27:33.101011] Test not passed.
+[2025-04-21 19:27:33.101022] Running Score: 0/5
+
+[2025-04-21 19:27:33.101051] Evaluating test05 with the submitted solution.
+[2025-04-21 19:27:33.101957] Running '/home/solution/njvm/njvm /home/tests/test05/test05.bin'.
+[2025-04-21 19:27:33.220471] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:33.220515] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test05/test05.bin' available.
+[2025-04-21 19:27:33.220533] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test05/test05.bin' available.
+[2025-04-21 19:27:33.220557] Test not passed.
+[2025-04-21 19:27:33.220571] Running Score: 0/6
+
+[2025-04-21 19:27:33.220596] Evaluating test06 with the submitted solution.
+[2025-04-21 19:27:33.221706] Running '/home/solution/njvm/njvm /home/tests/test06/test06.bin'.
+[2025-04-21 19:27:33.339815] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:33.339848] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test06/test06.bin' available.
+[2025-04-21 19:27:33.339862] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test06/test06.bin' available.
+[2025-04-21 19:27:33.339880] Test not passed.
+[2025-04-21 19:27:33.339893] Running Score: 0/7
+
+[2025-04-21 19:27:33.339933] Evaluating test07 with the submitted solution.
+[2025-04-21 19:27:33.340707] Running '/home/solution/njvm/njvm /home/tests/test07/test07.bin'.
+[2025-04-21 19:27:33.455698] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:33.455732] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test07/test07.bin' available.
+[2025-04-21 19:27:33.455747] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test07/test07.bin' available.
+[2025-04-21 19:27:33.455765] Test not passed.
+[2025-04-21 19:27:33.455775] Running Score: 0/8
+
+[2025-04-21 19:27:33.455790] Evaluating test08 with the submitted solution.
+[2025-04-21 19:27:33.456879] Running '/home/solution/njvm/njvm /home/tests/test08/test08.bin'.
+[2025-04-21 19:27:33.576733] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:33.576763] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test08/test08.bin' available.
+[2025-04-21 19:27:33.576776] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test08/test08.bin' available.
+[2025-04-21 19:27:33.576794] Test not passed.
+[2025-04-21 19:27:33.576805] Running Score: 0/9
+
+[2025-04-21 19:27:33.576821] Evaluating test09 with the submitted solution.
+[2025-04-21 19:27:33.577642] Running '/home/solution/njvm/njvm /home/tests/test09/test09.bin'.
+[2025-04-21 19:27:33.681890] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-21 19:27:33.681956] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test09/test09.bin' available.
+[2025-04-21 19:27:33.681983] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test09/test09.bin' available.
+[2025-04-21 19:27:33.682015] Test not passed.
+[2025-04-21 19:27:33.682036] Running Score: 0/10
+
+[2025-04-21 19:27:33.682067] Evaluating test10 with the submitted solution.
+[2025-04-21 19:27:33.683214] Running '/home/solution/njvm/njvm /home/tests/test10/test10.bin'.
+[2025-04-21 19:27:38.689135] Failed test due to timeout.
+[2025-04-21 19:27:38.689175] Test not passed.
+[2025-04-21 19:27:38.689189] Running Score: 0/11
+
+[2025-04-21 19:27:38.689705] Evaluating test11 with the submitted solution.
+[2025-04-21 19:27:38.690856] Running '/home/solution/njvm/njvm /home/tests/test11/test11.bin'.
+[2025-04-21 19:27:38.801934] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-21 19:27:38.801970] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test11/test11.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+1
+0
+1
+1
+[2025-04-21 19:27:38.801992] Test not passed.
+[2025-04-21 19:27:38.802003] Running Score: 0/12
+
+[2025-04-21 19:27:38.802021] Evaluating test12 with the submitted solution.
+[2025-04-21 19:27:38.802779] Running '/home/solution/njvm/njvm /home/tests/test12/test12.bin'.
+[2025-04-21 19:27:43.814672] Failed test due to timeout.
+[2025-04-21 19:27:43.814939] Test not passed.
+[2025-04-21 19:27:43.814966] Running Score: 0/13
+
+[2025-04-21 19:27:43.815004] Evaluating test13 with the submitted solution.
+[2025-04-21 19:27:43.815923] Running '/home/solution/njvm/njvm /home/tests/test13/test13.bin'.
+[2025-04-21 19:27:43.941144] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-21 19:27:43.941197] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test13/test13.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+3628800
+[2025-04-21 19:27:43.941235] Test not passed.
+[2025-04-21 19:27:43.941256] Running Score: 0/14
+
+[2025-04-21 19:27:43.941279] Evaluating test14 with the submitted solution.
+[2025-04-21 19:27:43.942533] Running '/home/solution/njvm/njvm /home/tests/test14/test14.bin'.
+[2025-04-21 19:27:44.060665] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-21 19:27:44.060930] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test14/test14.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0
+0
+1
+0
+0
+[2025-04-21 19:27:44.061006] Test not passed.
+[2025-04-21 19:27:44.061041] Running Score: 0/15
+
+[2025-04-21 19:27:44.061077] Evaluating test15 with the submitted solution.
+[2025-04-21 19:27:44.061964] Running '/home/solution/njvm/njvm /home/tests/test15/test15.bin'.
+[2025-04-21 19:27:49.077380] Failed test due to timeout.
+[2025-04-21 19:27:49.123563] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test15/test15.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+55
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+55
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+55
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+55
+0
+1
+1
+2
+3
+[2025-04-21 19:27:49.129525] Test not passed.
+[2025-04-21 19:27:49.129879] Running Score: 0/16
+
+[2025-04-21 19:27:49.130456] Evaluating test16 with the submitted solution.
+[2025-04-21 19:27:49.131619] Running '/home/solution/njvm/njvm /home/tests/test16/test16.bin'.
+[2025-04-21 19:27:54.144512] Failed test due to timeout.
+[2025-04-21 19:27:54.145068] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test16/test16.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = n(1) = 0
+[2025-04-21 19:27:54.145690] Test not passed.
+[2025-04-21 19:27:54.145721] Running Score: 0/17
+
+[2025-04-21 19:27:54.145754] Evaluating test17 with the submitted solution.
+[2025-04-21 19:27:54.146763] Running '/home/solution/njvm/njvm /home/tests/test17/test17.bin'.
+[2025-04-21 19:27:54.333216] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-21 19:27:54.333337] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test17/test17.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+n(1) = 0
+n(2) = 1
+n(3) = 1
+n(2) = 1
+n(3) = n(1) = 0
+n(2) = 1
+n(3) = 1
+n(4) = 2
+n(5) = 5
+n(6) = n(1) = 0
+n(2) = 1
+n(3) = 1
+n(7) = n(1) = 0
+n(2) = 1
+n(3) = 1
+n(8) = 3
+n(9) = n(1) = 0
+n(2) = 1
+n(3) = 1
+n(10) = 6
+n(11) = n(1) = 0
+n(2) = 1
+n(3) = 1
+n(12) = n(1) = 0
+n(2) = 1
+n(3) = 1
+n(13) = n(1) = 0
+n(2) = 1
+n(3) = 1
+n(14) = 
+[2025-04-21 19:27:54.333595] Test not passed.
+[2025-04-21 19:27:54.333622] Running Score: 0/18
+
+[2025-04-21 19:27:54.333653] Evaluating test18 with the submitted solution.
+[2025-04-21 19:27:54.334618] Running '/home/solution/njvm/njvm /home/tests/test18/test18.bin'.
+[2025-04-21 19:27:54.621825] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-21 19:27:54.621908] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test18/test18.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+5
+[2025-04-21 19:27:54.621947] Test not passed.
+[2025-04-21 19:27:54.621962] Running Score: 0/19
+
+[2025-04-21 19:27:54.621985] Evaluating test19 with the submitted solution.
+[2025-04-21 19:27:54.622816] Running '/home/solution/njvm/njvm /home/tests/test19/test19.bin'.
+[2025-04-21 19:27:54.890951] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-21 19:27:54.891027] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test19/test19.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+17
+[2025-04-21 19:27:54.891064] Test not passed.
+[2025-04-21 19:27:54.891079] Running Score: 0/20
+
+[2025-04-21 19:27:54.891118] Final score: 0/20 (0%). 
+[2025-04-21 19:27:54.891270] 50% are needed to pass.
+[2025-04-21 19:27:55.132848] You have NOT PASSED this assignment.
+[2025-04-21 19:27:55.133281] You can try again. Deadline: 01.06.2025 00:05
+

@@ -1,0 +1,178 @@
+[2025-04-22 18:51:12.984078] Start of evaluation log for submission '49b1b8dc-9df7-4f1e-937c-52ddd857e0ef'.
+[2025-04-22 18:51:12.984553] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-04-22 18:51:13.000748] Preparing the sandbox
+[2025-04-22 18:51:13.523943] Unpacking submission in sandbox
+[2025-04-22 18:51:13.861015] Building the test subject
+[2025-04-22 18:51:13.861525] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-04-22 18:51:14.275561] Build log:
+gcc -g -Wall -std=c99 -pedantic -o njvm src/njvm.c
+[2025-04-22 18:51:14.385803] Beginning evaluation.
+[2025-04-22 18:51:14.385919] Evaluating test00 with the submitted solution.
+[2025-04-22 18:51:14.386882] Running '/home/solution/njvm/njvm /home/tests/test00/test00.bin'.
+[2025-04-22 18:51:14.491228] Outputs match.
+[2025-04-22 18:51:14.491256] Test passed.
+[2025-04-22 18:51:14.491268] Running Score: 1/1
+
+[2025-04-22 18:51:14.491285] Evaluating test01 with the submitted solution.
+[2025-04-22 18:51:14.492195] Running '/home/solution/njvm/njvm /home/tests/test01/test01.bin'.
+[2025-04-22 18:51:14.596635] Outputs match.
+[2025-04-22 18:51:14.596659] Test passed.
+[2025-04-22 18:51:14.596670] Running Score: 2/2
+
+[2025-04-22 18:51:14.596688] Evaluating test02 with the submitted solution.
+[2025-04-22 18:51:14.597503] Running '/home/solution/njvm/njvm /home/tests/test02/test02.bin'.
+[2025-04-22 18:51:14.715483] Outputs match.
+[2025-04-22 18:51:14.715524] Test passed.
+[2025-04-22 18:51:14.715544] Running Score: 3/3
+
+[2025-04-22 18:51:14.715570] Evaluating test03 with the submitted solution.
+[2025-04-22 18:51:14.716725] Running '/home/solution/njvm/njvm /home/tests/test03/test03.bin'.
+[2025-04-22 18:51:14.824113] Outputs match.
+[2025-04-22 18:51:14.824137] Test passed.
+[2025-04-22 18:51:14.824147] Running Score: 4/4
+
+[2025-04-22 18:51:14.824164] Evaluating test04 with the submitted solution.
+[2025-04-22 18:51:14.824927] Running '/home/solution/njvm/njvm /home/tests/test04/test04.bin'.
+[2025-04-22 18:51:14.933067] Outputs match.
+[2025-04-22 18:51:14.933091] Test passed.
+[2025-04-22 18:51:14.933102] Running Score: 5/5
+
+[2025-04-22 18:51:14.933117] Evaluating test05 with the submitted solution.
+[2025-04-22 18:51:14.933904] Running '/home/solution/njvm/njvm /home/tests/test05/test05.bin'.
+[2025-04-22 18:51:15.041982] Outputs match.
+[2025-04-22 18:51:15.042013] Test passed.
+[2025-04-22 18:51:15.042024] Running Score: 6/6
+
+[2025-04-22 18:51:15.042043] Evaluating test06 with the submitted solution.
+[2025-04-22 18:51:15.042888] Running '/home/solution/njvm/njvm /home/tests/test06/test06.bin'.
+[2025-04-22 18:51:15.165245] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,5
+< 2
+< -2
+< -2
+< 2
+---
+> 328
+> -328
+> -328
+> 328
+[2025-04-22 18:51:15.165276] Test not passed.
+[2025-04-22 18:51:15.165287] Running Score: 6/7
+
+[2025-04-22 18:51:15.165305] Evaluating test07 with the submitted solution.
+[2025-04-22 18:51:15.166078] Running '/home/solution/njvm/njvm /home/tests/test07/test07.bin'.
+[2025-04-22 18:51:15.271854] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,5
+< 32
+< 32
+< -32
+< -32
+---
+> 112
+> 112
+> -112
+> -112
+[2025-04-22 18:51:15.271887] Test not passed.
+[2025-04-22 18:51:15.271898] Running Score: 6/8
+
+[2025-04-22 18:51:15.271929] Evaluating test08 with the submitted solution.
+[2025-04-22 18:51:15.272801] Running '/home/solution/njvm/njvm /home/tests/test08/test08.bin'.
+[2025-04-22 18:51:15.399012] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2
+< 8421000
+---
+> 8290440
+[2025-04-22 18:51:15.399045] Test not passed.
+[2025-04-22 18:51:15.399134] Running Score: 6/9
+
+[2025-04-22 18:51:15.399156] Evaluating test09 with the submitted solution.
+[2025-04-22 18:51:15.400283] Running '/home/solution/njvm/njvm /home/tests/test09/test09.bin'.
+[2025-04-22 18:51:15.524546] Outputs match.
+[2025-04-22 18:51:15.524571] Test passed.
+[2025-04-22 18:51:15.524582] Running Score: 7/10
+
+[2025-04-22 18:51:15.524599] Evaluating test10 with the submitted solution.
+[2025-04-22 18:51:15.525445] Running '/home/solution/njvm/njvm /home/tests/test10/test10.bin'.
+[2025-04-22 18:51:15.634561] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:15.634594] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test10/test10.bin' available.
+[2025-04-22 18:51:15.634610] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test10/test10.bin' available.
+[2025-04-22 18:51:15.634630] Test not passed.
+[2025-04-22 18:51:15.634641] Running Score: 7/11
+
+[2025-04-22 18:51:15.634659] Evaluating test11 with the submitted solution.
+[2025-04-22 18:51:15.635418] Running '/home/solution/njvm/njvm /home/tests/test11/test11.bin'.
+[2025-04-22 18:51:15.738562] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:15.738592] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test11/test11.bin' available.
+[2025-04-22 18:51:15.738605] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test11/test11.bin' available.
+[2025-04-22 18:51:15.738621] Test not passed.
+[2025-04-22 18:51:15.738632] Running Score: 7/12
+
+[2025-04-22 18:51:15.738648] Evaluating test12 with the submitted solution.
+[2025-04-22 18:51:15.739522] Running '/home/solution/njvm/njvm /home/tests/test12/test12.bin'.
+[2025-04-22 18:51:15.851171] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:15.851206] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test12/test12.bin' available.
+[2025-04-22 18:51:15.851220] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test12/test12.bin' available.
+[2025-04-22 18:51:15.851242] Test not passed.
+[2025-04-22 18:51:15.851253] Running Score: 7/13
+
+[2025-04-22 18:51:15.851271] Evaluating test13 with the submitted solution.
+[2025-04-22 18:51:15.852140] Running '/home/solution/njvm/njvm /home/tests/test13/test13.bin'.
+[2025-04-22 18:51:15.957107] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:15.957154] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test13/test13.bin' available.
+[2025-04-22 18:51:15.957168] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test13/test13.bin' available.
+[2025-04-22 18:51:15.957185] Test not passed.
+[2025-04-22 18:51:15.957196] Running Score: 7/14
+
+[2025-04-22 18:51:15.957213] Evaluating test14 with the submitted solution.
+[2025-04-22 18:51:15.957992] Running '/home/solution/njvm/njvm /home/tests/test14/test14.bin'.
+[2025-04-22 18:51:16.080214] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:16.080243] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test14/test14.bin' available.
+[2025-04-22 18:51:16.080256] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test14/test14.bin' available.
+[2025-04-22 18:51:16.080273] Test not passed.
+[2025-04-22 18:51:16.080283] Running Score: 7/15
+
+[2025-04-22 18:51:16.080299] Evaluating test15 with the submitted solution.
+[2025-04-22 18:51:16.081055] Running '/home/solution/njvm/njvm /home/tests/test15/test15.bin'.
+[2025-04-22 18:51:16.192773] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:16.192832] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test15/test15.bin' available.
+[2025-04-22 18:51:16.192862] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test15/test15.bin' available.
+[2025-04-22 18:51:16.192898] Test not passed.
+[2025-04-22 18:51:16.192914] Running Score: 7/16
+
+[2025-04-22 18:51:16.192939] Evaluating test16 with the submitted solution.
+[2025-04-22 18:51:16.194568] Running '/home/solution/njvm/njvm /home/tests/test16/test16.bin'.
+[2025-04-22 18:51:16.316686] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:16.316733] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test16/test16.bin' available.
+[2025-04-22 18:51:16.316751] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test16/test16.bin' available.
+[2025-04-22 18:51:16.316773] Test not passed.
+[2025-04-22 18:51:16.316787] Running Score: 7/17
+
+[2025-04-22 18:51:16.316809] Evaluating test17 with the submitted solution.
+[2025-04-22 18:51:16.317748] Running '/home/solution/njvm/njvm /home/tests/test17/test17.bin'.
+[2025-04-22 18:51:16.424605] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:16.424637] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test17/test17.bin' available.
+[2025-04-22 18:51:16.424651] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test17/test17.bin' available.
+[2025-04-22 18:51:16.424670] Test not passed.
+[2025-04-22 18:51:16.424680] Running Score: 7/18
+
+[2025-04-22 18:51:16.424697] Evaluating test18 with the submitted solution.
+[2025-04-22 18:51:16.425623] Running '/home/solution/njvm/njvm /home/tests/test18/test18.bin'.
+[2025-04-22 18:51:16.544777] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:16.544828] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test18/test18.bin' available.
+[2025-04-22 18:51:16.544843] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test18/test18.bin' available.
+[2025-04-22 18:51:16.544859] Test not passed.
+[2025-04-22 18:51:16.544870] Running Score: 7/19
+
+[2025-04-22 18:51:16.544885] Evaluating test19 with the submitted solution.
+[2025-04-22 18:51:16.546271] Running '/home/solution/njvm/njvm /home/tests/test19/test19.bin'.
+[2025-04-22 18:51:16.652940] Exit code was 139. All exit codes >= 127 fail the test.
+[2025-04-22 18:51:16.653051] No output (stdout) for '/home/solution/njvm/njvm /home/tests/test19/test19.bin' available.
+[2025-04-22 18:51:16.653076] No output (stderr) for '/home/solution/njvm/njvm /home/tests/test19/test19.bin' available.
+[2025-04-22 18:51:16.653094] Test not passed.
+[2025-04-22 18:51:16.653152] Running Score: 7/20
+
+[2025-04-22 18:51:16.653372] Final score: 7/20 (35%). 
+[2025-04-22 18:51:16.653679] 50% are needed to pass.
+[2025-04-22 18:51:16.849295] You have NOT PASSED this assignment.
+[2025-04-22 18:51:16.849660] You can try again. Deadline: 01.06.2025 00:05
+

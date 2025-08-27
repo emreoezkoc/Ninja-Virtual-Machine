@@ -1,0 +1,157 @@
+[2025-04-22 18:55:35.869357] Start of evaluation log for submission 'a58e9dfc-d5c7-4267-8443-afa50d9f2504'.
+[2025-04-22 18:55:35.869670] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-04-22 18:55:35.882086] Preparing the sandbox
+[2025-04-22 18:55:36.450696] Unpacking submission in sandbox
+[2025-04-22 18:55:36.803671] Building the test subject
+[2025-04-22 18:55:36.804021] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-04-22 18:55:37.195367] Build log:
+gcc -g -Wall -std=c99 -pedantic -o njvm src/njvm.c
+[2025-04-22 18:55:37.296977] Beginning evaluation.
+[2025-04-22 18:55:37.297088] Evaluating test00 with the submitted solution.
+[2025-04-22 18:55:37.298050] Running '/home/solution/njvm/njvm /home/tests/test00/test00.bin'.
+[2025-04-22 18:55:37.423760] Outputs match.
+[2025-04-22 18:55:37.423787] Test passed.
+[2025-04-22 18:55:37.423797] Running Score: 1/1
+
+[2025-04-22 18:55:37.423815] Evaluating test01 with the submitted solution.
+[2025-04-22 18:55:37.424888] Running '/home/solution/njvm/njvm /home/tests/test01/test01.bin'.
+[2025-04-22 18:55:37.536932] Outputs match.
+[2025-04-22 18:55:37.537028] Test passed.
+[2025-04-22 18:55:37.537040] Running Score: 2/2
+
+[2025-04-22 18:55:37.537056] Evaluating test02 with the submitted solution.
+[2025-04-22 18:55:37.538151] Running '/home/solution/njvm/njvm /home/tests/test02/test02.bin'.
+[2025-04-22 18:55:37.667604] Outputs match.
+[2025-04-22 18:55:37.667639] Test passed.
+[2025-04-22 18:55:37.667657] Running Score: 3/3
+
+[2025-04-22 18:55:37.667683] Evaluating test03 with the submitted solution.
+[2025-04-22 18:55:37.669356] Running '/home/solution/njvm/njvm /home/tests/test03/test03.bin'.
+[2025-04-22 18:55:37.779924] Outputs match.
+[2025-04-22 18:55:37.779949] Test passed.
+[2025-04-22 18:55:37.780193] Running Score: 4/4
+
+[2025-04-22 18:55:37.780223] Evaluating test04 with the submitted solution.
+[2025-04-22 18:55:37.781248] Running '/home/solution/njvm/njvm /home/tests/test04/test04.bin'.
+[2025-04-22 18:55:37.905109] Outputs match.
+[2025-04-22 18:55:37.905140] Test passed.
+[2025-04-22 18:55:37.905152] Running Score: 5/5
+
+[2025-04-22 18:55:37.905169] Evaluating test05 with the submitted solution.
+[2025-04-22 18:55:37.906475] Running '/home/solution/njvm/njvm /home/tests/test05/test05.bin'.
+[2025-04-22 18:55:38.021532] Outputs match.
+[2025-04-22 18:55:38.021564] Test passed.
+[2025-04-22 18:55:38.021577] Running Score: 6/6
+
+[2025-04-22 18:55:38.021595] Evaluating test06 with the submitted solution.
+[2025-04-22 18:55:38.022489] Running '/home/solution/njvm/njvm /home/tests/test06/test06.bin'.
+[2025-04-22 18:55:38.134320] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,5
+< 2
+< -2
+< -2
+< 2
+---
+> 328
+> -328
+> -328
+> 328
+[2025-04-22 18:55:38.134404] Test not passed.
+[2025-04-22 18:55:38.134419] Running Score: 6/7
+
+[2025-04-22 18:55:38.134441] Evaluating test07 with the submitted solution.
+[2025-04-22 18:55:38.135220] Running '/home/solution/njvm/njvm /home/tests/test07/test07.bin'.
+[2025-04-22 18:55:38.249034] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,5
+< 32
+< 32
+< -32
+< -32
+---
+> 112
+> 112
+> -112
+> -112
+[2025-04-22 18:55:38.249069] Test not passed.
+[2025-04-22 18:55:38.249080] Running Score: 6/8
+
+[2025-04-22 18:55:38.249100] Evaluating test08 with the submitted solution.
+[2025-04-22 18:55:38.250490] Running '/home/solution/njvm/njvm /home/tests/test08/test08.bin'.
+[2025-04-22 18:55:38.355382] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2
+< 8421000
+---
+> 8290440
+[2025-04-22 18:55:38.355421] Test not passed.
+[2025-04-22 18:55:38.355432] Running Score: 6/9
+
+[2025-04-22 18:55:38.355453] Evaluating test09 with the submitted solution.
+[2025-04-22 18:55:38.357500] Running '/home/solution/njvm/njvm /home/tests/test09/test09.bin'.
+[2025-04-22 18:55:38.487967] Outputs match.
+[2025-04-22 18:55:38.487998] Test passed.
+[2025-04-22 18:55:38.488008] Running Score: 7/10
+
+[2025-04-22 18:55:38.488023] Evaluating test10 with the submitted solution.
+[2025-04-22 18:55:38.488803] Running '/home/solution/njvm/njvm /home/tests/test10/test10.bin'.
+[2025-04-22 18:55:38.596983] Outputs match.
+[2025-04-22 18:55:38.597013] Test passed.
+[2025-04-22 18:55:38.597027] Running Score: 8/11
+
+[2025-04-22 18:55:38.597050] Evaluating test11 with the submitted solution.
+[2025-04-22 18:55:38.597815] Running '/home/solution/njvm/njvm /home/tests/test11/test11.bin'.
+[2025-04-22 18:55:38.705193] Outputs match.
+[2025-04-22 18:55:38.705218] Test passed.
+[2025-04-22 18:55:38.705228] Running Score: 9/12
+
+[2025-04-22 18:55:38.705244] Evaluating test12 with the submitted solution.
+[2025-04-22 18:55:38.706062] Running '/home/solution/njvm/njvm /home/tests/test12/test12.bin'.
+[2025-04-22 18:55:38.821117] Outputs match.
+[2025-04-22 18:55:38.821152] Test passed.
+[2025-04-22 18:55:38.821166] Running Score: 10/13
+
+[2025-04-22 18:55:38.821184] Evaluating test13 with the submitted solution.
+[2025-04-22 18:55:38.822149] Running '/home/solution/njvm/njvm /home/tests/test13/test13.bin'.
+[2025-04-22 18:55:38.928058] Outputs match.
+[2025-04-22 18:55:38.928086] Test passed.
+[2025-04-22 18:55:38.928097] Running Score: 11/14
+
+[2025-04-22 18:55:38.928114] Evaluating test14 with the submitted solution.
+[2025-04-22 18:55:38.929042] Running '/home/solution/njvm/njvm /home/tests/test14/test14.bin'.
+[2025-04-22 18:55:39.043738] Outputs match.
+[2025-04-22 18:55:39.043810] Test passed.
+[2025-04-22 18:55:39.043826] Running Score: 12/15
+
+[2025-04-22 18:55:39.043877] Evaluating test15 with the submitted solution.
+[2025-04-22 18:55:39.044914] Running '/home/solution/njvm/njvm /home/tests/test15/test15.bin'.
+[2025-04-22 18:55:39.148327] Outputs match.
+[2025-04-22 18:55:39.148362] Test passed.
+[2025-04-22 18:55:39.148379] Running Score: 13/16
+
+[2025-04-22 18:55:39.148403] Evaluating test16 with the submitted solution.
+[2025-04-22 18:55:39.149408] Running '/home/solution/njvm/njvm /home/tests/test16/test16.bin'.
+[2025-04-22 18:55:39.265882] Outputs match.
+[2025-04-22 18:55:39.265932] Test passed.
+[2025-04-22 18:55:39.265944] Running Score: 14/17
+
+[2025-04-22 18:55:39.265961] Evaluating test17 with the submitted solution.
+[2025-04-22 18:55:39.267111] Running '/home/solution/njvm/njvm /home/tests/test17/test17.bin'.
+[2025-04-22 18:55:39.394342] Outputs match.
+[2025-04-22 18:55:39.394366] Test passed.
+[2025-04-22 18:55:39.394377] Running Score: 15/18
+
+[2025-04-22 18:55:39.394394] Evaluating test18 with the submitted solution.
+[2025-04-22 18:55:39.395325] Running '/home/solution/njvm/njvm /home/tests/test18/test18.bin'.
+[2025-04-22 18:55:39.506589] Outputs match.
+[2025-04-22 18:55:39.506614] Test passed.
+[2025-04-22 18:55:39.506624] Running Score: 16/19
+
+[2025-04-22 18:55:39.506639] Evaluating test19 with the submitted solution.
+[2025-04-22 18:55:39.507457] Running '/home/solution/njvm/njvm /home/tests/test19/test19.bin'.
+[2025-04-22 18:55:39.609241] Outputs match.
+[2025-04-22 18:55:39.609268] Test passed.
+[2025-04-22 18:55:39.609279] Running Score: 17/20
+
+[2025-04-22 18:55:39.609306] Final score: 17/20 (85%). 
+[2025-04-22 18:55:39.609454] 50% are needed to pass.
+[2025-04-22 18:55:39.793808] You have PASSED this assignment.
+

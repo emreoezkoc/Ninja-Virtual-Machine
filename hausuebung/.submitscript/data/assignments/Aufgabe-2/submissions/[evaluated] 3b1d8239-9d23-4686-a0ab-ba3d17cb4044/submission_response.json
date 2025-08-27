@@ -1,0 +1,18 @@
+{
+    "accepted": true,
+    "immediate_evaluation": true,
+    "log": "[2025-06-11 15:55:16.609656] Received submission 3b1d8239-9d23-4686-a0ab-ba3d17cb4044\n[2025-06-11 15:55:16.609718] Ip: 172.18.0.4\n[2025-06-11 15:55:16.609758] Team members: [('\u00d6zkoc', 'Emre', '5426744')]\n[2025-06-11 15:55:17.003551] Your submission was ACCEPTED for course 'KSP-ss25', assignment 'Aufgabe-2'.\n[2025-06-11 15:55:17.003599] Your submission has the id 3b1d8239-9d23-4686-a0ab-ba3d17cb4044.\n[2025-06-11 15:55:17.003954] It will be evaluated shortly. Please check back soon for your results.\n",
+    "submission": {
+        "authors": [
+            {
+                "first_name": "Emre",
+                "last_name": "\u00d6zkoc",
+                "matriculation_number": "5426744"
+            }
+        ],
+        "evaluation_result": null,
+        "id": "3b1d8239-9d23-4686-a0ab-ba3d17cb4044",
+        "timestamp_ns": 1749650117003334599,
+        "upload_log": "[2025-06-11 15:55:16.609656] Received submission 3b1d8239-9d23-4686-a0ab-ba3d17cb4044\n[2025-06-11 15:55:16.609718] Ip: 172.18.0.4\n[2025-06-11 15:55:16.609758] Team members: [('\u00d6zkoc', 'Emre', '5426744')]\n[2025-06-11 15:55:17.003551] Your submission was ACCEPTED for course 'KSP-ss25', assignment 'Aufgabe-2'.\n[2025-06-11 15:55:17.003599] Your submission has the id 3b1d8239-9d23-4686-a0ab-ba3d17cb4044.\n[2025-06-11 15:55:17.003954] It will be evaluated shortly. Please check back soon for your results.\n\n"
+    }
+}

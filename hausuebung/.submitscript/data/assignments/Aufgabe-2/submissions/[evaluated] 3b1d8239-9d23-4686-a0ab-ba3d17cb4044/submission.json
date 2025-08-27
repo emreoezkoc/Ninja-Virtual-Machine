@@ -1,0 +1,20 @@
+{
+    "authors": [
+        {
+            "first_name": "Emre",
+            "last_name": "\u00d6zkoc",
+            "matriculation_number": "5426744"
+        }
+    ],
+    "evaluation_result": {
+        "comment": null,
+        "fixed": false,
+        "log": "[2025-06-11 15:55:17.005082] Start of evaluation log for submission '3b1d8239-9d23-4686-a0ab-ba3d17cb4044'.\n[2025-06-11 15:55:17.005417] Team member: ('\u00d6zkoc', 'Emre', '5426744')\n[2025-06-11 15:55:17.020896] Preparing the sandbox\n[2025-06-11 15:55:17.555119] Unpacking submission in sandbox\n[2025-06-11 15:55:17.864620] Building the test subject\n[2025-06-11 15:55:17.864930] Building submitted njvm with the supplied 'mknjvm'-script.\n[2025-06-11 15:55:18.312520] Build log:\ngcc -L bigint/bigint/build/lib -I bigint/bigint/build/include -g -Wall -std=c99 -pedantic -o njvm src/njvm.c -lbigint\n/usr/bin/ld: cannot find -lbigint\ncollect2: error: ld returned 1 exit status\n[2025-06-11 15:55:18.312549] Error: '/home/solution/njvm/mknjvm' failed (Exit code 1)!'\n[2025-06-11 15:55:18.312561] Error: Could not build the submitted solution.\n[2025-06-11 15:55:18.312588] Building the test subject failed.\n[2025-06-11 15:55:18.485089] You have NOT PASSED this assignment.\n[2025-06-11 15:55:18.485302] You can try again. Deadline: 14.07.2025 00:05\n",
+        "max_score": 0,
+        "passed": false,
+        "score": 0
+    },
+    "id": "3b1d8239-9d23-4686-a0ab-ba3d17cb4044",
+    "timestamp_ns": 1749650117003334599,
+    "upload_log": "[2025-06-11 15:55:16.609656] Received submission 3b1d8239-9d23-4686-a0ab-ba3d17cb4044\n[2025-06-11 15:55:16.609718] Ip: 172.18.0.4\n[2025-06-11 15:55:16.609758] Team members: [('\u00d6zkoc', 'Emre', '5426744')]\n[2025-06-11 15:55:17.003551] Your submission was ACCEPTED for course 'KSP-ss25', assignment 'Aufgabe-2'.\n[2025-06-11 15:55:17.003599] Your submission has the id 3b1d8239-9d23-4686-a0ab-ba3d17cb4044.\n[2025-06-11 15:55:17.003954] It will be evaluated shortly. Please check back soon for your results.\n\n"
+}

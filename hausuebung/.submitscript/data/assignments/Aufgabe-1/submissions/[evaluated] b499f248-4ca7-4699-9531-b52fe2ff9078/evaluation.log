@@ -1,0 +1,859 @@
+[2025-04-19 12:47:12.398871] Start of evaluation log for submission 'b499f248-4ca7-4699-9531-b52fe2ff9078'.
+[2025-04-19 12:47:12.399581] Team member: ('Özkoc', 'Emre', '5426744')
+[2025-04-19 12:47:12.411138] Preparing the sandbox
+[2025-04-19 12:47:13.083751] Unpacking submission in sandbox
+[2025-04-19 12:47:13.443632] Building the test subject
+[2025-04-19 12:47:13.451291] Building submitted njvm with the supplied 'mknjvm'-script.
+[2025-04-19 12:47:13.935719] Build log:
+gcc -g -Wall -std=c99 -pedantic -o njvm src/njvm.c
+[2025-04-19 12:47:14.053837] Beginning evaluation.
+[2025-04-19 12:47:14.054207] Evaluating test00 with the submitted solution.
+[2025-04-19 12:47:14.055302] Running '/home/solution/njvm/njvm /home/tests/test00/test00.bin'.
+[2025-04-19 12:47:14.170516] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2
+> 0000:   halt
+[2025-04-19 12:47:14.170606] Test not passed.
+[2025-04-19 12:47:14.170637] Running Score: 0/1
+
+[2025-04-19 12:47:14.171157] Evaluating test01 with the submitted solution.
+[2025-04-19 12:47:14.172764] Running '/home/solution/njvm/njvm /home/tests/test01/test01.bin'.
+[2025-04-19 12:47:14.302154] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,9
+< 42
+---
+> 0000:   pushc   42
+> 0001:   wrint
+> 0002:   pushc   10
+> 0003:   wrchr
+> 0004:   halt
+> push: stack[0] = 42
+> 42push: stack[0] = 10
+> 
+[2025-04-19 12:47:14.302424] Test not passed.
+[2025-04-19 12:47:14.302448] Running Score: 0/2
+
+[2025-04-19 12:47:14.302471] Evaluating test02 with the submitted solution.
+[2025-04-19 12:47:14.304147] Running '/home/solution/njvm/njvm /home/tests/test02/test02.bin'.
+[2025-04-19 12:47:14.425122] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,9
+< -42
+---
+> 0000:   pushc   -42
+> 0001:   wrint
+> 0002:   pushc   10
+> 0003:   wrchr
+> 0004:   halt
+> push: stack[0] = -42
+> -42push: stack[0] = 10
+> 
+[2025-04-19 12:47:14.425234] Test not passed.
+[2025-04-19 12:47:14.425347] Running Score: 0/3
+
+[2025-04-19 12:47:14.425412] Evaluating test03 with the submitted solution.
+[2025-04-19 12:47:14.426682] Running '/home/solution/njvm/njvm /home/tests/test03/test03.bin'.
+[2025-04-19 12:47:14.541601] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,13
+< 300
+---
+> 0000:   pushc   100
+> 0001:   pushc   200
+> 0002:   add
+> 0003:   wrint
+> 0004:   pushc   10
+> 0005:   wrchr
+> 0006:   halt
+> push: stack[0] = 100
+> push: stack[1] = 200
+> push: stack[0] = 300
+> 300push: stack[0] = 10
+> 
+[2025-04-19 12:47:14.541661] Test not passed.
+[2025-04-19 12:47:14.541684] Running Score: 0/4
+
+[2025-04-19 12:47:14.541719] Evaluating test04 with the submitted solution.
+[2025-04-19 12:47:14.543265] Running '/home/solution/njvm/njvm /home/tests/test04/test04.bin'.
+[2025-04-19 12:47:14.664825] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,13
+< -100
+---
+> 0000:   pushc   100
+> 0001:   pushc   200
+> 0002:   sub
+> 0003:   wrint
+> 0004:   pushc   10
+> 0005:   wrchr
+> 0006:   halt
+> push: stack[0] = 100
+> push: stack[1] = 200
+> push: stack[0] = -100
+> -100push: stack[0] = 10
+> 
+[2025-04-19 12:47:14.664890] Test not passed.
+[2025-04-19 12:47:14.664914] Running Score: 0/5
+
+[2025-04-19 12:47:14.664960] Evaluating test05 with the submitted solution.
+[2025-04-19 12:47:14.666229] Running '/home/solution/njvm/njvm /home/tests/test05/test05.bin'.
+[2025-04-19 12:47:14.796193] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,46
+< 20000
+< -20000
+< -20000
+< 20000
+---
+> 0000:   pushc   100
+> 0001:   pushc   200
+> 0002:   mul
+> 0003:   wrint
+> 0004:   pushc   10
+> 0005:   wrchr
+> 0006:   pushc   100
+> 0007:   pushc   -200
+> 0008:   mul
+> 0009:   wrint
+> 0010:   pushc   10
+> 0011:   wrchr
+> 0012:   pushc   -100
+> 0013:   pushc   200
+> 0014:   mul
+> 0015:   wrint
+> 0016:   pushc   10
+> 0017:   wrchr
+> 0018:   pushc   -100
+> 0019:   pushc   -200
+> 0020:   mul
+> 0021:   wrint
+> 0022:   pushc   10
+> 0023:   wrchr
+> 0024:   halt
+> push: stack[0] = 100
+> push: stack[1] = 200
+> push: stack[0] = 20000
+> 20000push: stack[0] = 10
+> 
+> push: stack[0] = 100
+> push: stack[1] = -200
+> push: stack[0] = -20000
+> -20000push: stack[0] = 10
+> 
+> push: stack[0] = -100
+> push: stack[1] = 200
+> push: stack[0] = -20000
+> -20000push: stack[0] = 10
+> 
+> push: stack[0] = -100
+> push: stack[1] = -200
+> push: stack[0] = 20000
+> 20000push: stack[0] = 10
+[2025-04-19 12:47:14.796250] Test not passed.
+[2025-04-19 12:47:14.796262] Running Score: 0/6
+
+[2025-04-19 12:47:14.796285] Evaluating test06 with the submitted solution.
+[2025-04-19 12:47:14.797213] Running '/home/solution/njvm/njvm /home/tests/test06/test06.bin'.
+[2025-04-19 12:47:14.929747] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,46
+< 2
+< -2
+< -2
+< 2
+---
+> 0000:   pushc   65712
+> 0001:   pushc   200
+> 0002:   div
+> 0003:   wrint
+> 0004:   pushc   10
+> 0005:   wrchr
+> 0006:   pushc   65712
+> 0007:   pushc   -200
+> 0008:   div
+> 0009:   wrint
+> 0010:   pushc   10
+> 0011:   wrchr
+> 0012:   pushc   -65712
+> 0013:   pushc   200
+> 0014:   div
+> 0015:   wrint
+> 0016:   pushc   10
+> 0017:   wrchr
+> 0018:   pushc   -65712
+> 0019:   pushc   -200
+> 0020:   div
+> 0021:   wrint
+> 0022:   pushc   10
+> 0023:   wrchr
+> 0024:   halt
+> push: stack[0] = 65712
+> push: stack[1] = 200
+> push: stack[0] = 328
+> 328push: stack[0] = 10
+> 
+> push: stack[0] = 65712
+> push: stack[1] = -200
+> push: stack[0] = -328
+> -328push: stack[0] = 10
+> 
+> push: stack[0] = -65712
+> push: stack[1] = 200
+> push: stack[0] = -328
+> -328push: stack[0] = 10
+> 
+> push: stack[0] = -65712
+> push: stack[1] = -200
+> push: stack[0] = 328
+> 328push: stack[0] = 10
+[2025-04-19 12:47:14.929822] Test not passed.
+[2025-04-19 12:47:14.929844] Running Score: 0/7
+
+[2025-04-19 12:47:14.929872] Evaluating test07 with the submitted solution.
+[2025-04-19 12:47:14.932091] Running '/home/solution/njvm/njvm /home/tests/test07/test07.bin'.
+[2025-04-19 12:47:15.060022] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2,5c2,46
+< 32
+< 32
+< -32
+< -32
+---
+> 0000:   pushc   65712
+> 0001:   pushc   200
+> 0002:    mod
+> 0003:   wrint
+> 0004:   pushc   10
+> 0005:   wrchr
+> 0006:   pushc   65712
+> 0007:   pushc   -200
+> 0008:    mod
+> 0009:   wrint
+> 0010:   pushc   10
+> 0011:   wrchr
+> 0012:   pushc   -65712
+> 0013:   pushc   200
+> 0014:    mod
+> 0015:   wrint
+> 0016:   pushc   10
+> 0017:   wrchr
+> 0018:   pushc   -65712
+> 0019:   pushc   -200
+> 0020:    mod
+> 0021:   wrint
+> 0022:   pushc   10
+> 0023:   wrchr
+> 0024:   halt
+> push: stack[0] = 65712
+> push: stack[1] = 200
+> push: stack[0] = 112
+> 112push: stack[0] = 10
+> 
+> push: stack[0] = 65712
+> push: stack[1] = -200
+> push: stack[0] = 112
+> 112push: stack[0] = 10
+> 
+> push: stack[0] = -65712
+> push: stack[1] = 200
+> push: stack[0] = -112
+> -112push: stack[0] = 10
+> 
+> push: stack[0] = -65712
+> push: stack[1] = -200
+> push: stack[0] = -112
+> -112push: stack[0] = 10
+[2025-04-19 12:47:15.060079] Test not passed.
+[2025-04-19 12:47:15.060095] Running Score: 0/8
+
+[2025-04-19 12:47:15.060108] Evaluating test08 with the submitted solution.
+[2025-04-19 12:47:15.061108] Running '/home/solution/njvm/njvm /home/tests/test08/test08.bin'.
+[2025-04-19 12:47:15.173310] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,17
+< 8421000
+---
+> 0000:   pushc   16384
+> 0001:   pushc   16384
+> 0002:   add
+> 0003:   pushc   8257672
+> 0004:   add
+> 0005:   wrint
+> 0006:   pushc   10
+> 0007:   wrchr
+> 0008:   halt
+> push: stack[0] = 16384
+> push: stack[1] = 16384
+> push: stack[0] = 32768
+> push: stack[1] = 8257672
+> push: stack[0] = 8290440
+> 8290440push: stack[0] = 10
+> 
+[2025-04-19 12:47:15.173392] Test not passed.
+[2025-04-19 12:47:15.173409] Running Score: 0/9
+
+[2025-04-19 12:47:15.173779] Evaluating test09 with the submitted solution.
+[2025-04-19 12:47:15.175150] Running '/home/solution/njvm/njvm /home/tests/test09/test09.bin'.
+[2025-04-19 12:47:15.291505] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+2c2,47
+< 210
+---
+> 0000:   pushc   0
+> 0001:   pushc   2
+> 0002:   pushc   -3
+> 0003:   asf     3
+> 0004:   pushc   1
+> 0005:   popl    0
+> 0006:   pushc   -5
+> 0007:   popl    1
+> 0008:   pushc   7
+> 0009:   popl    2
+> 0010:   pushl   -2
+> 0011:   pushl   -3
+> 0012:   mul
+> 0013:   pushl   -4
+> 0014:   add
+> 0015:   pushl   0
+> 0016:   pushl   1
+> 0017:   pushl   2
+> 0018:   mul
+> 0019:   mul
+> 0020:   mul
+> 0021:   wrint
+> 0022:   pushc   10
+> 0023:   wrchr
+> 0024:   rsf     0
+> 0025:   halt
+> push: stack[0] = 0
+> push: stack[1] = 2
+> push: stack[2] = -3
+> push: stack[3] = 0
+> push: stack[7] = 1
+> push: stack[7] = -5
+> push: stack[7] = 7
+> push: stack[7] = -3
+> push: stack[8] = 2
+> push: stack[7] = -6
+> push: stack[8] = 0
+> push: stack[7] = -6
+> push: stack[8] = 1
+> push: stack[9] = -5
+> push: stack[10] = 7
+> push: stack[9] = -35
+> push: stack[8] = -35
+> push: stack[7] = 210
+> 210push: stack[7] = 10
+> 
+[2025-04-19 12:47:15.291594] Test not passed.
+[2025-04-19 12:47:15.291618] Running Score: 0/10
+
+[2025-04-19 12:47:15.291643] Evaluating test10 with the submitted solution.
+[2025-04-19 12:47:15.292816] Running '/home/solution/njvm/njvm /home/tests/test10/test10.bin'.
+[2025-04-19 12:47:15.401577] Outputs differ. 'diff'-log (Expected output first, Limited to 50 lines/10000 characters):
+1a2,45
+> 0000:   call    37
+> 0001:   call    33
+> 0002:   jmp     2
+> 0003:   asf     0
+> 0004:   rdint
+> nicht vorhandener opcode: 0x1E
+> 0006:   rsf     0
+> 0007:   ret     0
+> 0008:   asf     0
+> 0009:   pushl   -3
+> 0010:   wrint
+> 0011:   rsf     0
+> 0012:   ret     0
+> 0013:   asf     0
+> 0014:   rdchr
+> nicht vorhandener opcode: 0x1E
+> 0016:   rsf     0
+> 0017:   ret     0
+> 0018:   asf     0
+> 0019:   pushl   -3
+> 0020:   wrchr
+> 0021:   rsf     0
+> 0022:   ret     0
+> 0023:   asf     0
+> 0024:   pushl   -3
+> nicht vorhandener opcode: 0x1E
+> 0026:   rsf     0
+> 0027:   ret     0
+> 0028:   asf     0
+> 0029:   pushl   -3
+> nicht vorhandener opcode: 0x1E
+> 0031:   rsf     0
+> 0032:   ret     0
+> 0033:   asf     0
+> 0034:   halt
+> 0035:   rsf     0
+> 0036:   ret     0
+> 0037:   asf     0
+> 0038:   rsf     0
+> 0039:   ret     0
+> push: stack[0] = 0
+> push: stack[1] = 0
+> push: stack[1] = 1
+> push: stack[2] = 0
+[2025-04-19 12:47:15.401632] Test not passed.
+[2025-04-19 12:47:15.401643] Running Score: 0/11
+
+[2025-04-19 12:47:15.401661] Evaluating test11 with the submitted solution.
+[2025-04-19 12:47:15.402454] Running '/home/solution/njvm/njvm /home/tests/test11/test11.bin'.
+[2025-04-19 12:47:15.510086] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-19 12:47:15.510161] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test11/test11.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0000:   call    37
+0001:   call    33
+0002:   jmp     2
+0003:   asf     0
+0004:   rdint
+nicht vorhandener opcode: 0x1E
+0006:   rsf     0
+0007:   ret     0
+0008:   asf     0
+0009:   pushl   -3
+0010:   wrint
+0011:   rsf     0
+0012:   ret     0
+0013:   asf     0
+0014:   rdchr
+nicht vorhandener opcode: 0x1E
+0016:   rsf     0
+0017:   ret     0
+0018:   asf     0
+0019:   pushl   -3
+0020:   wrchr
+0021:   rsf     0
+0022:   ret     0
+0023:   asf     0
+0024:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0026:   rsf     0
+0027:   ret     0
+0028:   asf     0
+0029:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0031:   rsf     0
+0032:   ret     0
+0033:   asf     0
+0034:   halt
+0035:   rsf     0
+0036:   ret     0
+0037:   asf     4
+0038:   pushc   1
+0039:   pushc   2
+0040:   lt
+0041:   popl    0
+0042:   pushc   0
+0043:   pushc   6
+0044:   ge
+0045:   popl    1
+0046:   pushl   0
+0047:   pushl   1
+0048:   ne
+[2025-04-19 12:47:15.510212] Test not passed.
+[2025-04-19 12:47:15.510222] Running Score: 0/12
+
+[2025-04-19 12:47:15.510237] Evaluating test12 with the submitted solution.
+[2025-04-19 12:47:15.511971] Running '/home/solution/njvm/njvm /home/tests/test12/test12.bin'.
+[2025-04-19 12:47:20.522999] Failed test due to timeout.
+[2025-04-19 12:47:20.523036] Test not passed.
+[2025-04-19 12:47:20.523049] Running Score: 0/13
+
+[2025-04-19 12:47:20.523067] Evaluating test13 with the submitted solution.
+[2025-04-19 12:47:20.524413] Running '/home/solution/njvm/njvm /home/tests/test13/test13.bin'.
+[2025-04-19 12:47:26.354276] Failed test due to timeout.
+[2025-04-19 12:47:28.478777] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test13/test13.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0000:   call    37
+0001:   call    33
+0002:   jmp     2
+0003:   asf     0
+0004:   rdint
+nicht vorhandener opcode: 0x1E
+0006:   rsf     0
+0007:   ret     0
+0008:   asf     0
+0009:   pushl   -3
+0010:   wrint
+0011:   rsf     0
+0012:   ret     0
+0013:   asf     0
+0014:   rdchr
+nicht vorhandener opcode: 0x1E
+0016:   rsf     0
+0017:   ret     0
+0018:   asf     0
+0019:   pushl   -3
+0020:   wrchr
+0021:   rsf     0
+0022:   ret     0
+0023:   asf     0
+0024:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0026:   rsf     0
+0027:   ret     0
+0028:   asf     0
+0029:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0031:   rsf     0
+0032:   ret     0
+0033:   asf     0
+0034:   halt
+0035:   rsf     0
+0036:   ret     0
+0037:   asf     1
+0038:   pushc   10
+0039:   popl    0
+0040:   pushl   0
+0041:   call    51
+nicht vorhandener opcode: 0x1C
+nicht vorhandener opcode: 0x1D
+0044:   call    8
+nicht vorhandener opcode: 0x1C
+0046:   pushc   10
+0047:   call    18
+nicht vorhandener opcode: 0x1C
+[2025-04-19 12:47:28.516055] Test not passed.
+[2025-04-19 12:47:28.516115] Running Score: 0/14
+
+[2025-04-19 12:47:28.516155] Evaluating test14 with the submitted solution.
+[2025-04-19 12:47:28.519133] Running '/home/solution/njvm/njvm /home/tests/test14/test14.bin'.
+[2025-04-19 12:47:29.203779] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-19 12:47:29.333841] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test14/test14.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0000:   call    37
+0001:   call    33
+0002:   jmp     2
+0003:   asf     0
+0004:   rdint
+nicht vorhandener opcode: 0x1E
+0006:   rsf     0
+0007:   ret     0
+0008:   asf     0
+0009:   pushl   -3
+0010:   wrint
+0011:   rsf     0
+0012:   ret     0
+0013:   asf     0
+0014:   rdchr
+nicht vorhandener opcode: 0x1E
+0016:   rsf     0
+0017:   ret     0
+0018:   asf     0
+0019:   pushl   -3
+0020:   wrchr
+0021:   rsf     0
+0022:   ret     0
+0023:   asf     0
+0024:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0026:   rsf     0
+0027:   ret     0
+0028:   asf     0
+0029:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0031:   rsf     0
+0032:   ret     0
+0033:   asf     0
+0034:   halt
+0035:   rsf     0
+0036:   ret     0
+0037:   asf     2
+0038:   pushc   10
+0039:   popl    0
+0040:   pushc   0
+0041:   popl    1
+0042:   jmp     56
+0043:   pushl   1
+0044:   call    62
+nicht vorhandener opcode: 0x1C
+nicht vorhandener opcode: 0x1D
+0047:   call    8
+nicht vorhandener opcode: 0x1C
+[2025-04-19 12:47:29.335070] Test not passed.
+[2025-04-19 12:47:29.335113] Running Score: 0/15
+
+[2025-04-19 12:47:29.335134] Evaluating test15 with the submitted solution.
+[2025-04-19 12:47:29.336264] Running '/home/solution/njvm/njvm /home/tests/test15/test15.bin'.
+[2025-04-19 12:47:34.888736] Failed test due to timeout.
+[2025-04-19 12:47:36.249184] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test15/test15.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0000:   call    37
+0001:   call    33
+0002:   jmp     2
+0003:   asf     0
+0004:   rdint
+nicht vorhandener opcode: 0x1E
+0006:   rsf     0
+0007:   ret     0
+0008:   asf     0
+0009:   pushl   -3
+0010:   wrint
+0011:   rsf     0
+0012:   ret     0
+0013:   asf     0
+0014:   rdchr
+nicht vorhandener opcode: 0x1E
+0016:   rsf     0
+0017:   ret     0
+0018:   asf     0
+0019:   pushl   -3
+0020:   wrchr
+0021:   rsf     0
+0022:   ret     0
+0023:   asf     0
+0024:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0026:   rsf     0
+0027:   ret     0
+0028:   asf     0
+0029:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0031:   rsf     0
+0032:   ret     0
+0033:   asf     0
+0034:   halt
+0035:   rsf     0
+0036:   ret     0
+0037:   asf     2
+0038:   pushc   10
+0039:   popl    0
+0040:   pushc   0
+0041:   popl    1
+0042:   jmp     56
+0043:   pushl   1
+0044:   call    62
+nicht vorhandener opcode: 0x1C
+nicht vorhandener opcode: 0x1D
+0047:   call    8
+nicht vorhandener opcode: 0x1C
+[2025-04-19 12:47:36.271092] Test not passed.
+[2025-04-19 12:47:36.271292] Running Score: 0/16
+
+[2025-04-19 12:47:36.271466] Evaluating test16 with the submitted solution.
+[2025-04-19 12:47:36.274316] Running '/home/solution/njvm/njvm /home/tests/test16/test16.bin'.
+[2025-04-19 12:47:41.813274] Failed test due to timeout.
+[2025-04-19 12:47:43.112813] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test16/test16.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0000:   call    37
+0001:   call    33
+0002:   jmp     2
+0003:   asf     0
+0004:   rdint
+nicht vorhandener opcode: 0x1E
+0006:   rsf     0
+0007:   ret     0
+0008:   asf     0
+0009:   pushl   -3
+0010:   wrint
+0011:   rsf     0
+0012:   ret     0
+0013:   asf     0
+0014:   rdchr
+nicht vorhandener opcode: 0x1E
+0016:   rsf     0
+0017:   ret     0
+0018:   asf     0
+0019:   pushl   -3
+0020:   wrchr
+0021:   rsf     0
+0022:   ret     0
+0023:   asf     0
+0024:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0026:   rsf     0
+0027:   ret     0
+0028:   asf     0
+0029:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0031:   rsf     0
+0032:   ret     0
+0033:   asf     0
+0034:   halt
+0035:   rsf     0
+0036:   ret     0
+0037:   asf     1
+0038:   pushc   1
+0039:   popl    0
+0040:   jmp     75
+0041:   pushc   110
+0042:   call    18
+nicht vorhandener opcode: 0x1C
+0044:   pushc   40
+0045:   call    18
+nicht vorhandener opcode: 0x1C
+0047:   pushl   0
+0048:   call    8
+[2025-04-19 12:47:43.130625] Test not passed.
+[2025-04-19 12:47:43.130736] Running Score: 0/17
+
+[2025-04-19 12:47:43.130773] Evaluating test17 with the submitted solution.
+[2025-04-19 12:47:43.133741] Running '/home/solution/njvm/njvm /home/tests/test17/test17.bin'.
+[2025-04-19 12:47:48.539722] Failed test due to timeout.
+[2025-04-19 12:47:49.747243] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test17/test17.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0000:   call    37
+0001:   call    33
+0002:   jmp     2
+0003:   asf     0
+0004:   rdint
+nicht vorhandener opcode: 0x1E
+0006:   rsf     0
+0007:   ret     0
+0008:   asf     0
+0009:   pushl   -3
+0010:   wrint
+0011:   rsf     0
+0012:   ret     0
+0013:   asf     0
+0014:   rdchr
+nicht vorhandener opcode: 0x1E
+0016:   rsf     0
+0017:   ret     0
+0018:   asf     0
+0019:   pushl   -3
+0020:   wrchr
+0021:   rsf     0
+0022:   ret     0
+0023:   asf     0
+0024:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0026:   rsf     0
+0027:   ret     0
+0028:   asf     0
+0029:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0031:   rsf     0
+0032:   ret     0
+0033:   asf     0
+0034:   halt
+0035:   rsf     0
+0036:   ret     0
+0037:   asf     1
+0038:   pushc   1
+0039:   popl    0
+0040:   jmp     75
+0041:   pushc   110
+0042:   call    18
+nicht vorhandener opcode: 0x1C
+0044:   pushc   40
+0045:   call    18
+nicht vorhandener opcode: 0x1C
+0047:   pushl   0
+0048:   call    8
+[2025-04-19 12:47:49.768809] Test not passed.
+[2025-04-19 12:47:49.768896] Running Score: 0/18
+
+[2025-04-19 12:47:49.768924] Evaluating test18 with the submitted solution.
+[2025-04-19 12:47:49.771144] Running '/home/solution/njvm/njvm /home/tests/test18/test18.bin'.
+[2025-04-19 12:47:49.941388] Results do not match. Expected a success with exit code '0', but submission failed with exit code '1'.
+[2025-04-19 12:47:49.941472] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test18/test18.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0000:   call    37
+0001:   call    33
+0002:   jmp     2
+0003:   asf     0
+0004:   rdint
+nicht vorhandener opcode: 0x1E
+0006:   rsf     0
+0007:   ret     0
+0008:   asf     0
+0009:   pushl   -3
+0010:   wrint
+0011:   rsf     0
+0012:   ret     0
+0013:   asf     0
+0014:   rdchr
+nicht vorhandener opcode: 0x1E
+0016:   rsf     0
+0017:   ret     0
+0018:   asf     0
+0019:   pushl   -3
+0020:   wrchr
+0021:   rsf     0
+0022:   ret     0
+0023:   asf     0
+0024:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0026:   rsf     0
+0027:   ret     0
+0028:   asf     0
+0029:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0031:   rsf     0
+0032:   ret     0
+0033:   asf     0
+0034:   halt
+0035:   rsf     0
+0036:   ret     0
+0037:   asf     0
+0038:   pushc   3
+0039:   pushc   4
+0040:   call    50
+nicht vorhandener opcode: 0x1C
+nicht vorhandener opcode: 0x1D
+0043:   call    8
+nicht vorhandener opcode: 0x1C
+0045:   pushc   10
+0046:   call    18
+nicht vorhandener opcode: 0x1C
+0048:   rsf     0
+[2025-04-19 12:47:49.941527] Test not passed.
+[2025-04-19 12:47:49.941538] Running Score: 0/19
+
+[2025-04-19 12:47:49.941555] Evaluating test19 with the submitted solution.
+[2025-04-19 12:47:49.942297] Running '/home/solution/njvm/njvm /home/tests/test19/test19.bin'.
+[2025-04-19 12:47:55.262104] Failed test due to timeout.
+[2025-04-19 12:47:56.122323] Output (stdout) of '/home/solution/njvm/njvm /home/tests/test19/test19.bin' (Limited to 50 lines/10000 characters):
+Ninja Virtual Machine started
+0000:   call    37
+0001:   call    33
+0002:   jmp     2
+0003:   asf     0
+0004:   rdint
+nicht vorhandener opcode: 0x1E
+0006:   rsf     0
+0007:   ret     0
+0008:   asf     0
+0009:   pushl   -3
+0010:   wrint
+0011:   rsf     0
+0012:   ret     0
+0013:   asf     0
+0014:   rdchr
+nicht vorhandener opcode: 0x1E
+0016:   rsf     0
+0017:   ret     0
+0018:   asf     0
+0019:   pushl   -3
+0020:   wrchr
+0021:   rsf     0
+0022:   ret     0
+0023:   asf     0
+0024:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0026:   rsf     0
+0027:   ret     0
+0028:   asf     0
+0029:   pushl   -3
+nicht vorhandener opcode: 0x1E
+0031:   rsf     0
+0032:   ret     0
+0033:   asf     0
+0034:   halt
+0035:   rsf     0
+0036:   ret     0
+0037:   asf     2
+0038:   pushc   51
+0039:   popl    0
+0040:   pushc   221
+0041:   popl    1
+0042:   jmp     56
+0043:   pushl   0
+0044:   pushl   1
+0045:   gt
+0046:   brf     52
+0047:   pushl   0
+0048:   pushl   1
+[2025-04-19 12:47:56.134357] Test not passed.
+[2025-04-19 12:47:56.134419] Running Score: 0/20
+
+[2025-04-19 12:47:56.134568] Final score: 0/20 (0%). 
+[2025-04-19 12:47:56.134867] 50% are needed to pass.
+[2025-04-19 12:47:56.336639] You have NOT PASSED this assignment.
+[2025-04-19 12:47:56.337001] You can try again. Deadline: 01.06.2025 00:05
+
